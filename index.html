@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עדשת הליבה — ובחרת בחיים</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: #f5f5f8;
+  color: #1a1a2e;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* Navigation */
+nav {
+  position: sticky;
+  top: 0;
+  background: #1a1a2e;
+  padding: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.nav-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+}
+.nav-brand {
+  color: #ff8800;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 12px 20px;
+  white-space: nowrap;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 0;
+}
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  padding: 12px 14px;
+  display: block;
+  font-size: 0.88em;
+  transition: color 0.2s, background 0.2s;
+  white-space: nowrap;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ff8800;
+  background: rgba(255,136,0,0.1);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px 50px;
+}
+.hero h1 {
+  font-size: 2.6em;
+  margin-bottom: 12px;
+  color: #ff8800;
+}
+.hero .subtitle {
+  font-size: 1.25em;
+  color: #b0c4de;
+  max-width: 700px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+.hero .distinction {
+  display: inline-block;
+  background: rgba(255,136,0,0.15);
+  border: 1px solid rgba(255,136,0,0.4);
+  border-radius: 8px;
+  padding: 10px 24px;
+  color: #ffc080;
+  font-size: 0.95em;
+  margin-top: 10px;
+}
+
+/* Main content */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+}
+
+section {
+  margin-bottom: 50px;
+  scroll-margin-top: 60px;
+}
+section h2 {
+  color: #1a1a2e;
+  font-size: 1.7em;
+  border-bottom: 3px solid #ff8800;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+section h3 {
+  color: #2a5a8a;
+  font-size: 1.2em;
+  margin: 24px 0 12px;
+}
+
+p {
+  margin-bottom: 14px;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-right: 4px solid #667eea;
+}
+
+/* Axiom box */
+.axiom-box {
+  background: linear-gradient(135deg, #fff8f0, #fff3e0);
+  border: 2px solid #ff8800;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  margin: 20px 0;
+}
+.axiom-box .axiom-text {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+.axiom-box .axiom-explain {
+  font-size: 1.05em;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Ontological ladder */
+.ladder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  margin: 30px 0;
+}
+.ladder-step {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 30px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.15em;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  width: 280px;
+}
+.ladder-step:nth-child(1) {
+  background: linear-gradient(135deg, #ff8800, #e67700);
+  color: #fff;
+  font-size: 1.3em;
+}
+.ladder-step:nth-child(2) { border: 2px solid #ff8800; color: #1a1a2e; }
+.ladder-step:nth-child(3) { border: 2px solid #667eea; color: #2a5a8a; }
+.ladder-step:nth-child(4) { border: 2px solid #aaa; color: #555; }
+.ladder-arrow {
+  font-size: 1.6em;
+  color: #999;
+  line-height: 1;
+  padding: 4px 0;
+}
+
+/* Meaning box */
+.meaning {
+  background: #fff8f0;
+  border-right: 4px solid #ff8800;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 16px 0;
+}
+.meaning-label {
+  font-weight: bold;
+  color: #ff8800;
+  margin-bottom: 6px;
+}
+
+/* Via negativa / positiva */
+.via-box {
+  background: #fff;
+  border-radius: 8px;
+  padding: 22px;
+  margin: 14px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.via-box.negativa {
+  border-right: 4px solid #c0392b;
+}
+.via-box.positiva {
+  border-right: 4px solid #27ae60;
+}
+.via-box h4 {
+  margin-bottom: 10px;
+}
+.via-box.negativa h4 { color: #c0392b; }
+.via-box.positiva h4 { color: #27ae60; }
+
+/* Epistemology concepts */
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+.concept-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  text-align: center;
+}
+.concept-card .concept-name {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #2a5a8a;
+  margin-bottom: 4px;
+}
+.concept-card .concept-hebrew {
+  font-size: 1.1em;
+  color: #667eea;
+  margin-bottom: 10px;
+}
+.concept-card .concept-desc {
+  font-size: 0.95em;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Principles list */
+.principles {
+  counter-reset: principle;
+  list-style: none;
+  padding: 0;
+}
+.principles li {
+  counter-increment: principle;
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: relative;
+  padding-right: 60px;
+}
+.principles li::before {
+  content: counter(principle);
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  background: #667eea;
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+.principles li strong {
+  color: #1a1a2e;
+}
+
+/* Social architecture numbered */
+.social-list {
+  counter-reset: social;
+  list-style: none;
+  padding: 0;
+}
+.social-list li {
+  counter-increment: social;
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px 20px 16px 20px;
+  padding-right: 56px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  position: relative;
+}
+.social-list li::before {
+  content: counter(social);
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  background: #2a5a8a;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.85em;
+}
+
+/* Vulnerability cards */
+.vuln-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-right: 4px solid #e74c3c;
+}
+.vuln-card h4 {
+  color: #c0392b;
+  margin-bottom: 8px;
+}
+
+/* Pathology table */
+.pathology-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.pathology-table th {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 14px 16px;
+  text-align: right;
+  font-size: 0.95em;
+}
+.pathology-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+  vertical-align: top;
+}
+.pathology-table tr:last-child td {
+  border-bottom: none;
+}
+.pathology-table tr:nth-child(even) {
+  background: #fafafa;
+}
+.pattern-num {
+  display: inline-block;
+  background: #ff8800;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 28px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+.pattern-name {
+  font-weight: bold;
+  color: #1a1a2e;
+}
+
+/* Pathology detail cards */
+.pathology-detail {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-right: 5px solid #ff8800;
+}
+.pathology-detail .p-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.pathology-detail .p-num {
+  background: #ff8800;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1em;
+  flex-shrink: 0;
+}
+.pathology-detail .p-name {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #1a1a2e;
+}
+.pathology-detail .p-english {
+  font-size: 0.85em;
+  color: #888;
+  direction: ltr;
+  display: inline;
+}
+.pathology-detail .p-body {
+  color: #333;
+  line-height: 1.8;
+}
+
+/* Cross-links */
+.cross-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.cross-link {
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px;
+  text-decoration: none;
+  color: #1a1a2e;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  border-top: 3px solid #667eea;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cross-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+.cross-link .cl-name {
+  font-weight: bold;
+  color: #2a5a8a;
+  margin-bottom: 6px;
+}
+.cross-link .cl-how {
+  font-size: 0.9em;
+  color: #666;
+}
+
+/* Highlight box */
+.highlight-box {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  border: 2px solid #ff8800;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 20px 0;
+  text-align: center;
+  font-size: 1.05em;
+  font-weight: bold;
+  color: #1a1a2e;
+}
+
+/* Blockquote */
+blockquote {
+  background: #f0f4fa;
+  border-right: 4px solid #667eea;
+  padding: 16px 22px;
+  margin: 16px 0;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+  color: #333;
+}
+blockquote.english {
+  direction: ltr;
+  text-align: left;
+  border-right: none;
+  border-left: 4px solid #667eea;
+  border-radius: 8px 0 0 8px;
+}
+
+/* Footer */
+footer {
+  background: #1a1a2e;
+  color: #888;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9em;
+}
+footer a {
+  color: #ff8800;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .hero h1 { font-size: 1.8em; }
+  .hero .subtitle { font-size: 1.05em; }
+  .nav-brand { padding: 10px 14px; font-size: 0.95em; }
+  .nav-links a { padding: 10px 10px; font-size: 0.8em; }
+  .ladder-step { width: 220px; padding: 14px 20px; }
+  .concept-grid { grid-template-columns: 1fr; }
+  .pathology-detail .p-header { flex-wrap: wrap; }
+  section h2 { font-size: 1.4em; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-inner">
+    <span class="nav-brand">עדשת הליבה</span>
+    <ul class="nav-links">
+      <li><a href="#axiom">אקסיומה</a></li>
+      <li><a href="#ladder">סולם אונטולוגי</a></li>
+      <li><a href="#spirit">רוח האדם</a></li>
+      <li><a href="#epistemology">אפיסטמולוגיה</a></li>
+      <li><a href="#social">ארכיטקטורה חברתית</a></li>
+      <li><a href="#discourse">שיח הדדי</a></li>
+      <li><a href="#vulnerabilities">פגיעויות מבניות</a></li>
+      <li><a href="#pathology">דפוסי פתולוגיה</a></li>
+      <li><a href="#applied">יישום</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>עדשת הליבה</h1>
+  <div class="subtitle">
+    ארכיטקטורה מבנית לכל תרבות שבוחרת בחיים וברוח האדם
+  </div>
+  <div class="distinction">
+    זו אינה השקפת עולם — זו התשתית המבנית המינימלית שעליה תרבויות שונות יכולות לבנות
+  </div>
+</div>
+
+<!-- Main Content -->
+<div class="container">
+
+  <!-- Axiom -->
+  <section id="axiom">
+    <h2>אקסיומה</h2>
+    <div class="axiom-box">
+      <div class="axiom-text">ובחרת בחיים</div>
+      <div class="axiom-explain">
+        לבחור בחיים — לפני שמגדירים מה חיים אומרים.<br>
+        אוריינטציה טרום-רציונלית.<br>
+        לקבל כל מחויבות הנובעת מבחירה זו ככל שהיא מתבהרת.
+      </div>
+    </div>
+    <div class="meaning">
+      <div class="meaning-label">משמעות</div>
+      האקסיומה אינה טענה תיאורטית — היא עמדת מוצא. היא קודמת לכל ויכוח על ערכים, כי בלי הבחירה בחיים אין בסיס משותף לשום דיון.
+    </div>
+  </section>
+
+  <!-- Ontological Ladder -->
+  <section id="ladder">
+    <h2>סולם אונטולוגי</h2>
+    <p>כל שכבה דורשת את השכבה שמתחתיה אך <strong>אינה ניתנת לצמצום אליה</strong>:</p>
+
+    <div class="ladder">
+      <div class="ladder-step">רוח האדם</div>
+      <div class="ladder-arrow">↑</div>
+      <div class="ladder-step">חיים</div>
+      <div class="ladder-arrow">↑</div>
+      <div class="ladder-step">מנגנון</div>
+      <div class="ladder-arrow">↑</div>
+      <div class="ladder-step">חומר</div>
+    </div>
+
+    <div class="meaning">
+      <div class="meaning-label">עיקרון מפתח: מהות ≠ מצע</div>
+      המוגלובין זקוק לאטומי ברזל; המוגלובין <strong>אינו</strong> ברזל.
+      מנגנון זקוק לחומר; מהותו אינה חומר.
+      חיים זקוקים למנגנונים; מהותם אינה מנגנון.
+      רוח האדם זקוקה לחיים; מהותה אינה ביולוגיה.
+    </div>
+
+    <div class="card">
+      <p>כל ניסיון לצמצם שכבה עליונה לשכבה תחתונה — ביולוגיה לכימיה, תודעה לנוירולוגיה, חברה ליחידים — מחמיץ את המהות. השכבה התחתונה היא תנאי הכרחי, לא הסבר מספיק.</p>
+    </div>
+  </section>
+
+  <!-- Human Spirit -->
+  <section id="spirit">
+    <h2>רוח האדם</h2>
+    <p>מה זו רוח האדם? ההגדרה עוברת בשני מסלולים משלימים:</p>
+
+    <div class="via-box negativa">
+      <h4>Via Negativa — מה רוח האדם אינה</h4>
+      <p><strong>חפצון</strong> (אובייקטיפיקציה).</p>
+      <ul style="margin: 10px 20px; line-height: 2;">
+        <li><strong>מצד המפעיל:</strong> כוח שרירותי או הונאה</li>
+        <li><strong>מצד הנתון:</strong> כניעות תודעה — הכנעת התודעה</li>
+        <li>בעריצות מוחלטת יש חיים, אבל רוח האדם מרוסקת</li>
+      </ul>
+    </div>
+
+    <div class="via-box positiva">
+      <h4>Via Positiva — מה רוח האדם כן</h4>
+      <p>כל אדם מיישם עקרונות משותפים מתוך התפיסה שלו ומתוך הידע המקומי שלו. אף אדם אינו חפץ של אדם אחר, כי כולם מחויבים לאותן מחויבויות מבניות שמאפשרות לחברה להתקיים.</p>
+    </div>
+
+    <div class="highlight-box">
+      שם שיש חפצון — שם רוח האדם נעדרת.<br>
+      שם שכל אדם פועל מתוך מחויבות מבנית משותפת — שם רוח האדם נוכחת.
+    </div>
+  </section>
+
+  <!-- Epistemology -->
+  <section id="epistemology">
+    <h2>אפיסטמולוגיה: פלח, תיאוריה, שאלה</h2>
+    <p>איך אנחנו יודעים — הגשר בין "מה קיים" ל"איך אנחנו מסדרים".</p>
+
+    <div class="concept-grid">
+      <div class="concept-card">
+        <div class="concept-name">פלח</div>
+        <div class="concept-hebrew">Pelach</div>
+        <div class="concept-desc">נתח קונקרטי של מציאות במרחב-זמן. האימפריה הרומית. תא ספציפי. השכונה הזו.</div>
+      </div>
+      <div class="concept-card">
+        <div class="concept-name">תיאוריה</div>
+        <div class="concept-hebrew">Theory</div>
+        <div class="concept-desc">מערכת מושגית חסרת-זמן המתארת דפוסים לרוחב פלחים. מכניקה ניוטונית. כלכלת שוק. פסיכואנליזה.</div>
+      </div>
+      <div class="concept-card">
+        <div class="concept-name">שאלה</div>
+        <div class="concept-hebrew">Question</div>
+        <div class="concept-desc">הכוח המניע שמחבר יודע לפלח דרך תיאוריה. השאלה היא המנוע של הידיעה.</div>
+      </div>
+    </div>
+
+    <h3>עקרונות מפתח</h3>
+    <ol class="principles">
+      <li>
+        <strong>המציאות עשירה מכל תיאוריה.</strong>
+        כל תיאוריה היא אור חד-גוני — מאירה פן אחד, משאירה אחרים בצל. אף מסגרת יחידה אינה ממצה פלח.
+      </li>
+      <li>
+        <strong>המרחב הרציונלי הוא ממשי.</strong>
+        כשהשאלה חדה דיה בהקשר ספציפי (פלח), הלוגיקה יכולה לתת תשובה חד-משמעית. תשובות שונות לאותו פלח תחת אותה שאלה משמען: או שהשאלות בעצם שונות, או שתשובה אחת שגויה. המבנה הסיבתי הוא ממשי.
+      </li>
+      <li>
+        <strong>ערך-מציאות מופרז הוא המלכודת.</strong>
+        הענקת "ערך מציאות" מוגזם לתיאוריה חסרת-זמן על חשבון הפלח הקונקרטי מובילה לקיפאון — ובסופו של דבר לאנטי-רציונליות כתגובת נגד. סיינטיזם הוא מקרה אחד; כל -איזם שמחליף את המודל בשלם הולך באותו מסלול.
+      </li>
+      <li>
+        <strong>תיאוריות מרובות, מציאות אחת.</strong>
+        הבנת פלח דורשת נכונות להביא עדשות תיאורטיות שונות. הפלח הוא ראשוני; התיאוריות משרתות אותו.
+      </li>
+    </ol>
+
+    <div class="meaning">
+      <div class="meaning-label">גשר</div>
+      האפיסטמולוגיה מגשרת בין הסולם האונטולוגי לארכיטקטורה החברתית: הלוגיקה נותנת תשובות חד-משמעיות <em>בתוך</em> שאלה חדה המופנית לפלח ספציפי, אבל אף תיאוריה יחידה אינה ממצה את המציאות. ביסוס זה מסביר מדוע העדשה עצמה מוגבלת ומודעת-עצמית — ומזין ישירות את דפוס "פטיש היציבות" (הענקת ערך-מציאות מופרז לתיאוריה אחת מקפיאה את החשיבה).
+    </div>
+  </section>
+
+  <!-- Social Architecture -->
+  <section id="social">
+    <h2>ארכיטקטורה חברתית</h2>
+
+    <ol class="social-list">
+      <li>
+        <strong>חברה הכרחית.</strong>
+        אדם שגדל כשצרכיו הפיזיים מסופקים אך ללא שפה — מת. לא רק רוחנית, אלא פיזית. פריחה דורשת מבנה חברתי.
+      </li>
+      <li>
+        <strong>נורמות הכרחיות.</strong>
+        נורמות מנהלות דחפים. אי אפשר לבטל נורמות; אפשר רק לקנפג אותן. חברה עם דחפים בלבד אינה בת-קיימא.
+      </li>
+      <li>
+        <strong>ספקטרום הנורמות.</strong>
+        מופנמות לחלוטין ("אל תגנוב סכו"ם ממארחים") ↔ מושרשות תרבותית/דתית ↔ נאכפות פורמלית (חוק). כל המיקומים על הספקטרום הזה קיימים בכל חברה.
+      </li>
+      <li>
+        <strong>מבחן הכדאיות.</strong>
+        דפוסים חברתיים בני-קיימא מייצרים אינטראקציות שמחזקות אותם. דפוסים לא-בני-קיימא מייצרים אינטראקציות שמערערות אותם.
+      </li>
+    </ol>
+  </section>
+
+  <!-- Mutual Discourse -->
+  <section id="discourse">
+    <h2>שיח הדדי</h2>
+
+    <div class="card">
+      <p>שיח משותף דורש <strong>מחויבות הדדית לכללי יסוד</strong>. מדענים חולקים על מודלים אבל מסכימים על שיטה. השכבה המשותפת הזו היא מה שהופך מחלוקת לפרודוקטיבית.</p>
+    </div>
+
+    <div class="meaning">
+      <div class="meaning-label">עקרון הידע המקומי</div>
+      מערכת שבה כל אדם צריך להבין רק את תחומו + כללי יסוד משותפים — זו לא סתם עדיפה, זו <strong>האפשרות הבת-קיימא היחידה</strong>. אף אחד לא יכול להכיל את כל הידע.
+    </div>
+
+    <div class="vuln-card" style="border-right-color: #e74c3c;">
+      <h4>אזהרה מבנית</h4>
+      <p>מי שמבקש שליטה <strong>יתקוף כל מרחב שיח משותף</strong>, כי כללי יסוד משותפים מגבילים כוח שרירותי.</p>
+    </div>
+  </section>
+
+  <!-- Structural Vulnerabilities -->
+  <section id="vulnerabilities">
+    <h2>פגיעויות מבניות</h2>
+
+    <div class="vuln-card">
+      <h4>מילוי נישה</h4>
+      <p>כל ריכוז של משאבים או סמכות יוצר נישה. טפילים ימלאו אותה. חוק ביולוגי, חל על מוסדות.</p>
+    </div>
+
+    <div class="vuln-card">
+      <h4>טפילות מוסדית</h4>
+      <p>כל מוסד מרכז כוח ← מושך את מי שמבקשים כוח למען הכוח עצמו. זהו חפצון המוסדות.</p>
+    </div>
+
+    <div class="vuln-card">
+      <h4>המובן מאליו חסר ההגנה</h4>
+      <p>נורמות מובנות מאליהן הן עצמתיות מאוד אבל חסרות מערכת חיסון. לשקרן בחברה של אמון יש יתרון התחלתי עצום ויכול לצבור כוח שרירותי — מעבר מהונאה לכוח גס.</p>
+    </div>
+
+    <div class="vuln-card">
+      <h4>שריפות קטנות מונעות את השריפה הגדולה</h4>
+      <p>הפרות נורמות קלות מעמידות את המערכת על כך שנורמות קיימות. כמו שריפות מבוקרות שמונעות שריפת יער. חברה שמעולם לא נתקלה בהפרות חסרת הגנה כשהן מגיעות.</p>
+    </div>
+  </section>
+
+  <!-- Pathology Detection -->
+  <section id="pathology">
+    <h2>שבעת דפוסי הפתולוגיה</h2>
+    <p>דפוסים מבניים לזיהוי פתולוגיות אידיאולוגיות — כלים אנליטיים שחלים בכל הקשר:</p>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">1</div>
+        <div>
+          <div class="p-name">פטיש היציבות <span class="p-english">Stability Fetish</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        הענקת "ערך מציאות" מופרז לתיאוריה אחת והחלתה על כל הפלחים. "מדיטציה פותרת את כל הבעיות החברתיות." "מתמטיקה מתארת את כל המציאות." העדשה החד-גונית שנטעתה באור לבן. מוביל לקיפאון ← תגובת נגד אנטי-רציונלית.
+      </div>
+    </div>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">2</div>
+        <div>
+          <div class="p-name">לכידת ייצוג <span class="p-english">Representation Capture</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        ניכוס הייצוג של קבוצה, רעיון או תנועה למטרות מניפולציה. מי שמדבר "בשם" קבוצה שולט בנרטיב שלה מבלי שהקבוצה בחרה בכך.
+      </div>
+    </div>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">3</div>
+        <div>
+          <div class="p-name">היפוך השכנוע <span class="p-english">Persuasion Inversion</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        שימוש בפאתוס כדי להרוס לוגוס, ואז העברת כל הסמכות לאתוס — כלומר, כוח הקביעה השרירותי של הדובר. שלושת המודים של אריסטו, מנושקים.
+      </div>
+    </div>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">4</div>
+        <div>
+          <div class="p-name">ההיפוך הגדול <span class="p-english">The Great Inversion</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        מסגור <strong>כל</strong> הנורמות ככלי דיכוי ← משחרר את המבקר מלתאר חזון חיובי אי-פעם ← יוצר היררכיית ביקורת חד-כיוונית (העוין ביותר ← הפחות עוין) עם מרכז שאינו ניתן לביקורת. מנתק עבר מהווה ומעתיד. מגייס דחפים על ידי היפוך תפקיד הנורמה בריסונם.
+      </div>
+    </div>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">5</div>
+        <div>
+          <div class="p-name">מפל הכניעה <span class="p-english">Submission Cascade</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        שלושה שלבים של כניעה למבני כוח לא-לגיטימיים:
+        <ol style="margin: 10px 20px; line-height: 2.2;">
+          <li><strong>אינטרס</strong> — קידום קריירה</li>
+          <li><strong>מיליה</strong> — לחץ חברתי/עמיתים</li>
+          <li><strong>זהות</strong> — השלב העמוק ביותר: פתרון דיסוננס קוגניטיבי</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">6</div>
+        <div>
+          <div class="p-name">נאמנות למושגים נזילים <span class="p-english">Fluid Concept Loyalty</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        נאמנות שבטית למונח ("התנגדות לדיכוי") שההגדרה שלו נשלטת על ידי מישהו אחר. כניעות תודעה טהורה. אתה חושב שאתה נאמן לרעיון, אבל הרעיון משנה את משמעותו מתחת לרגליך.
+      </div>
+    </div>
+
+    <div class="pathology-detail">
+      <div class="p-header">
+        <div class="p-num">7</div>
+        <div>
+          <div class="p-name">איחוד סמכויות <span class="p-english">Authority Unification</span></div>
+        </div>
+      </div>
+      <div class="p-body">
+        קריסת תחומים נפרדים (מוסרי, רציונלי, אקדמי) לאחד. חיסול ביקורת רציונלית "בשם המוסר" וביקורת מוסרית "בשם המומחיות". הסרת הבלמים הפנימיים של כל תחום.
+      </div>
+    </div>
+  </section>
+
+  <!-- Applied -->
+  <section id="applied">
+    <h2>יישום: איפה העדשה פועלת</h2>
+    <p>עדשת הליבה היא השכבה האנליטית הבסיסית — כל פרויקטי המחקר מיישמים אותה:</p>
+
+    <div class="cross-links">
+      <a class="cross-link" href="https://aosshalem-dev.github.io/derug-arim/" target="_blank">
+        <div class="cl-name">דירוג ערים</div>
+        <div class="cl-how">ניתוח ארגונים דרך דפוסי פתולוגיה; סינתזת ראיות דרך מודל שלוש השכבות</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/progressive-rosetta-stone/" target="_blank">
+        <div class="cl-name">אבן רוזטה — מיפוי שפה</div>
+        <div class="cl-how">מיפוי אידיאולוגי דרך היפוך שכנוע + נאמנות למושגים נזילים</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/education-minisite/" target="_blank">
+        <div class="cl-name">חינוך — UNESCO / SDG4</div>
+        <div class="cl-how">ניתוח פדגוגיה ביקורתית דרך איחוד סמכויות + ההיפוך הגדול</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/israel-science-academy/" target="_blank">
+        <div class="cl-name">אקדמיית המדעים — SEL</div>
+        <div class="cl-how">ביקורת SEL דרך "כלי ריק" כמופע של נאמנות למושגים נזילים</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/sel-research/" target="_blank">
+        <div class="cl-name">מחקר SEL</div>
+        <div class="cl-how">ניתוח תכניות למידה רגשית-חברתית — פערי ראיות, החלפת פיתיון</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/shefi-research/" target="_blank">
+        <div class="cl-name">מחקר שפ"י</div>
+        <div class="cl-how">השירות הפסיכולוגי-ייעוצי — מבנים מוסדיים, חדירה לבתי ספר</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/ima-medical-ethics/" target="_blank">
+        <div class="cl-name">הר"י — אתיקה רפואית</div>
+        <div class="cl-how">אבחנת "ללא אג'נדה" כראיה — שפה מגוננת בהנחיות מקצועיות</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/victim-representation/" target="_blank">
+        <div class="cl-name">ייצוג קורבנות</div>
+        <div class="cl-how">לכידת ייצוג בפועל — מי מדבר בשם מי</div>
+      </a>
+      <a class="cross-link" href="https://aosshalem-dev.github.io/safeschool/" target="_blank">
+        <div class="cl-name">SafeSchool</div>
+        <div class="cl-how">תוכן חינוכי מאחורי חומת תשלום — מנגנוני שכנוע</div>
+      </a>
+    </div>
+
+    <div class="highlight-box">
+      העדשה תמיד פעילה אבל לעתים נדירות מצוטטת במפורש.<br>
+      כשהדפוס מתאים — שמו אותו. עם ראיות.
+    </div>
+  </section>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  צבי שלם · עדשת הליבה — ובחרת בחיים
+  <br>
+  <a href="https://aosshalem-dev.github.io/rosetta-stone/hub.html">חזרה למרכז המחקר</a>
+</footer>
+
+<!-- Active nav highlighting -->
+<script>
+(function() {
+  const links = document.querySelectorAll('.nav-links a');
+  const sections = [];
+  links.forEach(link => {
+    const id = link.getAttribute('href').replace('#', '');
+    const el = document.getElementById(id);
+    if (el) sections.push({ id, el, link });
+  });
+
+  function update() {
+    let current = sections[0];
+    for (const s of sections) {
+      if (s.el.getBoundingClientRect().top <= 80) current = s;
+    }
+    links.forEach(l => l.classList.remove('active'));
+    if (current) current.link.classList.add('active');
+  }
+
+  window.addEventListener('scroll', update);
+  update();
+})();
+</script>
+
+</body>
+</html>
