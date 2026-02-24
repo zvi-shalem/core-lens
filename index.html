@@ -47,9 +47,9 @@ nav {
 .nav-links a {
   color: #ccc;
   text-decoration: none;
-  padding: 12px 14px;
+  padding: 12px 12px;
   display: block;
-  font-size: 0.88em;
+  font-size: 0.85em;
   transition: color 0.2s, background 0.2s;
   white-space: nowrap;
 }
@@ -113,9 +113,7 @@ section h3 {
   margin: 24px 0 12px;
 }
 
-p {
-  margin-bottom: 14px;
-}
+p { margin-bottom: 14px; }
 
 /* Cards */
 .card {
@@ -204,15 +202,9 @@ p {
   margin: 14px 0;
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
-.via-box.negativa {
-  border-right: 4px solid #c0392b;
-}
-.via-box.positiva {
-  border-right: 4px solid #27ae60;
-}
-.via-box h4 {
-  margin-bottom: 10px;
-}
+.via-box.negativa { border-right: 4px solid #c0392b; }
+.via-box.positiva { border-right: 4px solid #27ae60; }
+.via-box h4 { margin-bottom: 10px; }
 .via-box.negativa h4 { color: #c0392b; }
 .via-box.positiva h4 { color: #27ae60; }
 
@@ -279,9 +271,7 @@ p {
   font-weight: bold;
   font-size: 0.95em;
 }
-.principles li strong {
-  color: #1a1a2e;
-}
+.principles li strong { color: #1a1a2e; }
 
 /* Social architecture numbered */
 .social-list {
@@ -330,57 +320,12 @@ p {
   margin-bottom: 8px;
 }
 
-/* Pathology table */
-.pathology-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 20px 0;
-  background: #fff;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-}
-.pathology-table th {
-  background: #1a1a2e;
-  color: #fff;
-  padding: 14px 16px;
-  text-align: right;
-  font-size: 0.95em;
-}
-.pathology-table td {
-  padding: 14px 16px;
-  border-bottom: 1px solid #eee;
-  vertical-align: top;
-}
-.pathology-table tr:last-child td {
-  border-bottom: none;
-}
-.pathology-table tr:nth-child(even) {
-  background: #fafafa;
-}
-.pattern-num {
-  display: inline-block;
-  background: #ff8800;
-  color: #fff;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  text-align: center;
-  line-height: 28px;
-  font-weight: bold;
-  font-size: 0.9em;
-}
-.pattern-name {
-  font-weight: bold;
-  color: #1a1a2e;
-}
-
 /* Pathology detail cards */
 .pathology-detail {
   background: #fff;
   border-radius: 10px;
   padding: 24px;
-  margin-bottom: 18px;
+  margin-bottom: 24px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
   border-right: 5px solid #ff8800;
 }
@@ -417,6 +362,35 @@ p {
 .pathology-detail .p-body {
   color: #333;
   line-height: 1.8;
+}
+
+/* Case study boxes inside pathology cards */
+.case-study {
+  background: #f8f4ff;
+  border: 1px solid #d5c8f0;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-top: 16px;
+}
+.case-study-label {
+  font-size: 0.8em;
+  font-weight: bold;
+  color: #7c3aed;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.case-study p {
+  margin-bottom: 8px;
+  font-size: 0.95em;
+}
+.case-study .source-link {
+  font-size: 0.85em;
+  color: #7c3aed;
+  text-decoration: none;
+}
+.case-study .source-link:hover {
+  text-decoration: underline;
 }
 
 /* Cross-links */
@@ -480,6 +454,172 @@ blockquote.english {
   border-left: 4px solid #667eea;
   border-radius: 8px 0 0 8px;
 }
+blockquote .source {
+  display: block;
+  font-size: 0.85em;
+  color: #888;
+  font-style: normal;
+  margin-top: 8px;
+}
+
+/* Critical quote */
+blockquote.critical {
+  border-right-color: #c0392b;
+  background: #fef5f5;
+}
+blockquote.critical.english {
+  border-right: none;
+  border-left-color: #c0392b;
+}
+
+/* Raw concept box */
+.raw-concept {
+  background: #fff;
+  border: 2px solid #1a1a2e;
+  border-radius: 10px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.raw-concept .concept-num {
+  display: inline-block;
+  background: #1a1a2e;
+  color: #ff8800;
+  padding: 4px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.9em;
+  margin-bottom: 12px;
+}
+.raw-concept .concept-title {
+  font-size: 1.15em;
+  font-weight: bold;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+.raw-concept .human-text {
+  color: #333;
+  line-height: 1.9;
+  font-style: italic;
+}
+.raw-concept .human-notice {
+  font-size: 0.8em;
+  color: #999;
+  margin-top: 10px;
+  font-style: normal;
+}
+
+/* Diagnostic tool card */
+.diagnostic {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-right: 5px solid #27ae60;
+}
+.diagnostic h4 {
+  color: #27ae60;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+.diagnostic .mechanism {
+  background: #f0faf0;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 10px 0;
+  font-size: 0.95em;
+}
+
+/* Power pattern */
+.power-pattern {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-right: 5px solid #8e44ad;
+}
+.power-pattern h4 {
+  color: #8e44ad;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+/* Cascade diagram */
+.cascade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  margin: 16px 0;
+}
+.cascade-step {
+  background: #fff;
+  border-radius: 8px;
+  padding: 14px 28px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  width: 300px;
+}
+.cascade-step:nth-child(1) { border: 2px solid #ddd; color: #666; }
+.cascade-step:nth-child(3) { border: 2px solid #e67e22; color: #e67e22; }
+.cascade-step:nth-child(5) { border: 2px solid #c0392b; color: #c0392b; font-size: 1.1em; }
+.cascade-arrow {
+  font-size: 1.4em;
+  color: #bbb;
+  line-height: 1;
+  padding: 2px 0;
+}
+
+/* Pathology cross-ref table */
+.cross-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-size: 0.85em;
+}
+.cross-table th {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 10px 12px;
+  text-align: right;
+  font-size: 0.9em;
+}
+.cross-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  vertical-align: top;
+}
+.cross-table tr:nth-child(even) { background: #fafafa; }
+.cross-table tr:last-child td { border-bottom: none; }
+
+/* Pipeline diagram */
+.pipeline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin: 16px 0;
+  font-size: 0.9em;
+}
+.pipeline-node {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 6px 14px;
+  white-space: nowrap;
+}
+.pipeline-arrow {
+  color: #999;
+  font-size: 1.2em;
+}
 
 /* Footer */
 footer {
@@ -499,11 +639,14 @@ footer a {
   .hero h1 { font-size: 1.8em; }
   .hero .subtitle { font-size: 1.05em; }
   .nav-brand { padding: 10px 14px; font-size: 0.95em; }
-  .nav-links a { padding: 10px 10px; font-size: 0.8em; }
+  .nav-links a { padding: 10px 8px; font-size: 0.78em; }
   .ladder-step { width: 220px; padding: 14px 20px; }
+  .cascade-step { width: 240px; }
   .concept-grid { grid-template-columns: 1fr; }
   .pathology-detail .p-header { flex-wrap: wrap; }
   section h2 { font-size: 1.4em; }
+  .cross-table { font-size: 0.78em; }
+  .pipeline { flex-direction: column; }
 }
 </style>
 </head>
@@ -515,13 +658,21 @@ footer a {
     <span class="nav-brand">עדשת הליבה</span>
     <ul class="nav-links">
       <li><a href="#axiom">אקסיומה</a></li>
-      <li><a href="#ladder">סולם אונטולוגי</a></li>
+      <li><a href="#ladder">סולם</a></li>
       <li><a href="#spirit">רוח האדם</a></li>
       <li><a href="#epistemology">אפיסטמולוגיה</a></li>
-      <li><a href="#social">ארכיטקטורה חברתית</a></li>
-      <li><a href="#discourse">שיח הדדי</a></li>
-      <li><a href="#vulnerabilities">פגיעויות מבניות</a></li>
-      <li><a href="#pathology">דפוסי פתולוגיה</a></li>
+      <li><a href="#social">חברה</a></li>
+      <li><a href="#discourse">שיח</a></li>
+      <li><a href="#vulnerabilities">פגיעויות</a></li>
+      <li><a href="#pathology">פתולוגיה</a></li>
+      <li><a href="#gnostocracy">גנוסטוקרטיה</a></li>
+      <li><a href="#mechanisms">מנגנונים</a></li>
+      <li><a href="#words">במילים שלהם</a></li>
+      <li><a href="#mirror">המראה</a></li>
+      <li><a href="#synthesis">סינתזה</a></li>
+      <li><a href="#antidote">התרופה</a></li>
+      <li><a href="#diagnostics">אבחון</a></li>
+      <li><a href="#sources">מקורות</a></li>
       <li><a href="#applied">יישום</a></li>
     </ul>
   </div>
@@ -541,7 +692,7 @@ footer a {
 <!-- Main Content -->
 <div class="container">
 
-  <!-- Axiom -->
+  <!-- ═══════════ Axiom ═══════════ -->
   <section id="axiom">
     <h2>אקסיומה</h2>
     <div class="axiom-box">
@@ -558,23 +709,23 @@ footer a {
     </div>
   </section>
 
-  <!-- Ontological Ladder -->
+  <!-- ═══════════ Ontological Ladder ═══════════ -->
   <section id="ladder">
     <h2>סולם אונטולוגי</h2>
     <p>כל שכבה דורשת את השכבה שמתחתיה אך <strong>אינה ניתנת לצמצום אליה</strong>:</p>
 
     <div class="ladder">
       <div class="ladder-step">רוח האדם</div>
-      <div class="ladder-arrow">↑</div>
+      <div class="ladder-arrow">&#8593;</div>
       <div class="ladder-step">חיים</div>
-      <div class="ladder-arrow">↑</div>
+      <div class="ladder-arrow">&#8593;</div>
       <div class="ladder-step">מנגנון</div>
-      <div class="ladder-arrow">↑</div>
+      <div class="ladder-arrow">&#8593;</div>
       <div class="ladder-step">חומר</div>
     </div>
 
     <div class="meaning">
-      <div class="meaning-label">עיקרון מפתח: מהות ≠ מצע</div>
+      <div class="meaning-label">עיקרון מפתח: מהות &#8800; מצע</div>
       המוגלובין זקוק לאטומי ברזל; המוגלובין <strong>אינו</strong> ברזל.
       מנגנון זקוק לחומר; מהותו אינה חומר.
       חיים זקוקים למנגנונים; מהותם אינה מנגנון.
@@ -586,7 +737,7 @@ footer a {
     </div>
   </section>
 
-  <!-- Human Spirit -->
+  <!-- ═══════════ Human Spirit ═══════════ -->
   <section id="spirit">
     <h2>רוח האדם</h2>
     <p>מה זו רוח האדם? ההגדרה עוברת בשני מסלולים משלימים:</p>
@@ -610,9 +761,19 @@ footer a {
       שם שיש חפצון — שם רוח האדם נעדרת.<br>
       שם שכל אדם פועל מתוך מחויבות מבנית משותפת — שם רוח האדם נוכחת.
     </div>
+
+    <h3>מנגנוני הכניעה — איך התודעה נכנעת</h3>
+    <div class="card">
+      <p>המושגים מתקבצים לקטגוריה קוהרנטית: <strong>מנגנונים שבהם אנשים מפסיקים לחשוב באופן עצמאי</strong>. שלושה מנגנונים נצפים:</p>
+      <ul style="margin: 10px 20px; line-height: 2.2;">
+        <li><strong>זהות כגורם שורש</strong> — אמירת דברים לצורך קידום מקצועי פותרת דיסוננס קוגניטיבי ברמת הזהות</li>
+        <li><strong>נאמנות שבטית למושגים נזילים</strong> — נאמנות למונח שהגדרתו נשלטת על ידי גורם אחר</li>
+        <li><strong>איחוד סמכויות</strong> — קריסת תחומים נפרדים לאחד, המסירה בלמים פנימיים</li>
+      </ul>
+    </div>
   </section>
 
-  <!-- Epistemology -->
+  <!-- ═══════════ Epistemology ═══════════ -->
   <section id="epistemology">
     <h2>אפיסטמולוגיה: פלח, תיאוריה, שאלה</h2>
     <p>איך אנחנו יודעים — הגשר בין "מה קיים" ל"איך אנחנו מסדרים".</p>
@@ -661,7 +822,7 @@ footer a {
     </div>
   </section>
 
-  <!-- Social Architecture -->
+  <!-- ═══════════ Social Architecture ═══════════ -->
   <section id="social">
     <h2>ארכיטקטורה חברתית</h2>
 
@@ -676,16 +837,21 @@ footer a {
       </li>
       <li>
         <strong>ספקטרום הנורמות.</strong>
-        מופנמות לחלוטין ("אל תגנוב סכו"ם ממארחים") ↔ מושרשות תרבותית/דתית ↔ נאכפות פורמלית (חוק). כל המיקומים על הספקטרום הזה קיימים בכל חברה.
+        מופנמות לחלוטין ("אל תגנוב סכו"ם ממארחים") &#8596; מושרשות תרבותית/דתית &#8596; נאכפות פורמלית (חוק). כל המיקומים על הספקטרום הזה קיימים בכל חברה.
       </li>
       <li>
         <strong>מבחן הכדאיות.</strong>
         דפוסים חברתיים בני-קיימא מייצרים אינטראקציות שמחזקות אותם. דפוסים לא-בני-קיימא מייצרים אינטראקציות שמערערות אותם.
       </li>
     </ol>
+
+    <div class="meaning">
+      <div class="meaning-label">משמעות</div>
+      מי שטוען ש"כל הנורמות הן דיכוי" לא מציע חירות — הוא מציע חברה לא-בת-קיימא. הנורמות ניתנות לשינוי, לוויכוח, להחלפה — אבל לא לביטול. הדחף עצמו אינו מספיק לבניית חברה.
+    </div>
   </section>
 
-  <!-- Mutual Discourse -->
+  <!-- ═══════════ Mutual Discourse ═══════════ -->
   <section id="discourse">
     <h2>שיח הדדי</h2>
 
@@ -698,13 +864,35 @@ footer a {
       מערכת שבה כל אדם צריך להבין רק את תחומו + כללי יסוד משותפים — זו לא סתם עדיפה, זו <strong>האפשרות הבת-קיימא היחידה</strong>. אף אחד לא יכול להכיל את כל הידע.
     </div>
 
+    <h3>הבחנת בייליי: חשיבה ביקורתית מול פדגוגיה ביקורתית</h3>
+    <div class="card">
+      <p>ההבדל שחושף את הכל:</p>
+      <blockquote class="english">
+        "Critical thinking evaluates the <strong>truth value</strong> of claims. Critical pedagogy sees claims as <strong>expressions of power</strong>."
+        <span class="source">Bailey, 2017</span>
+      </blockquote>
+      <p>חשיבה ביקורתית שומרת על השיח — היא שואלת "האם זה נכון?" ומניחה שהתשובה ניתנת להשגה רציונלית. פדגוגיה ביקורתית מרסקת את השיח — היא שואלת "מי נהנה?" ומניחה שהתשובה תמיד כוח.</p>
+      <p>כשהחלפת פיתיון מתרחשת — "ביקורתי" מוחלף מ"בוחן אמת" ל"חושף כוח" — <strong>מרחב השיח המשותף קורס</strong>. אין עוד כללי יסוד משותפים.</p>
+    </div>
+
     <div class="vuln-card" style="border-right-color: #e74c3c;">
       <h4>אזהרה מבנית</h4>
-      <p>מי שמבקש שליטה <strong>יתקוף כל מרחב שיח משותף</strong>, כי כללי יסוד משותפים מגבילים כוח שרירותי.</p>
+      <p>מי שמבקש שליטה <strong>יתקוף כל מרחב שיח משותף</strong>, כי כללי יסוד משותפים מגבילים כוח שרירותי. ההתקפה יכולה לבוא בשפת "שחרור" — אבל התוצאה היא חיסול השיח עצמו.</p>
     </div>
+
+    <h3>עדויות ממקור ראשון</h3>
+    <blockquote class="critical">
+      "יש עבודה ברמה הגלויה ויש עבודה ברמה הסמויה. זו עבודה סובברסיבית."
+      <span class="source">זלמנסון, חוקרת חינוך ישראלית</span>
+    </blockquote>
+    <blockquote class="critical">
+      "מהפכה קומוניסטית בכיתה בלי שההורים ישימו לב."
+      <span class="source">מיכאלי, חוקר חינוך ישראלי</span>
+    </blockquote>
+    <p>כשאנשי המקצוע עצמם מתארים את פעולתם כ"סובברסיבית" ו"סמויה" — זו העדות החזקה ביותר: הם יודעים שהם פועלים נגד כללי היסוד של השיח המשותף.</p>
   </section>
 
-  <!-- Structural Vulnerabilities -->
+  <!-- ═══════════ Structural Vulnerabilities ═══════════ -->
   <section id="vulnerabilities">
     <h2>פגיעויות מבניות</h2>
 
@@ -715,7 +903,21 @@ footer a {
 
     <div class="vuln-card">
       <h4>טפילות מוסדית</h4>
-      <p>כל מוסד מרכז כוח ← מושך את מי שמבקשים כוח למען הכוח עצמו. זהו חפצון המוסדות.</p>
+      <p>כל מוסד מרכז כוח &#8592; מושך את מי שמבקשים כוח למען הכוח עצמו. זהו חפצון המוסדות.</p>
+
+      <div class="case-study">
+        <div class="case-study-label">דפוס הסלמה מוסדית — מנתוני פרוטוקולים עירוניים</div>
+        <p>23 החלטות מועצה ב-5 ערים חושפות תבנית חוזרת:</p>
+        <ol style="margin: 8px 20px; line-height: 2;">
+          <li>מינוי יועץ/ת</li>
+          <li>הקמת ועדה</li>
+          <li>הכרזה על מדיניות</li>
+          <li>פרוטוקול תפעולי מחייב</li>
+          <li>הקצאת תקציב</li>
+        </ol>
+        <p>~8 אנשים מניעים את כל 23 הממצאים. לא תנועה המונית — יזמות מוסדית מרוכזת של מיעוט מונע.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/derug-arim/" target="_blank">דירוג ערים &#8592;</a>
+      </div>
     </div>
 
     <div class="vuln-card">
@@ -727,13 +929,22 @@ footer a {
       <h4>שריפות קטנות מונעות את השריפה הגדולה</h4>
       <p>הפרות נורמות קלות מעמידות את המערכת על כך שנורמות קיימות. כמו שריפות מבוקרות שמונעות שריפת יער. חברה שמעולם לא נתקלה בהפרות חסרת הגנה כשהן מגיעות.</p>
     </div>
+
+    <h3>דיוק מסגור: המטרה אינה אוטופיה</h3>
+    <div class="power-pattern">
+      <h4>אריסטוקרטיית פסאודו-ייצגנים</h4>
+      <p>"אוטופיה" היא השיווק, לא המטרה. המטרה בפועל היא היררכיה חדשה: <strong>אריסטוקרטיה של פסאודו-ייצגנים</strong> — כוח מרוכז אצל מי שטוענים לדבר בשם המדוכאים.</p>
+      <p>ההבחנה חשובה: פשיזם הוא כוח בשם הכוח. מרקסיזם הוא כוח בשם האנטי-כוח. תוצאה דומה, אריזה שונה.</p>
+      <p>"בית הספר הפנימי" לא מבקש הרס של הסדר הליברלי כמטרה בפני עצמה — הוא מבקש לבנות היררכיה חדשה על חורבותיו.</p>
+    </div>
   </section>
 
-  <!-- Pathology Detection -->
+  <!-- ═══════════ Seven Pathology Patterns ═══════════ -->
   <section id="pathology">
     <h2>שבעת דפוסי הפתולוגיה</h2>
     <p>דפוסים מבניים לזיהוי פתולוגיות אידיאולוגיות — כלים אנליטיים שחלים בכל הקשר:</p>
 
+    <!-- Pattern 1 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">1</div>
@@ -742,10 +953,18 @@ footer a {
         </div>
       </div>
       <div class="p-body">
-        הענקת "ערך מציאות" מופרז לתיאוריה אחת והחלתה על כל הפלחים. "מדיטציה פותרת את כל הבעיות החברתיות." "מתמטיקה מתארת את כל המציאות." העדשה החד-גונית שנטעתה באור לבן. מוביל לקיפאון ← תגובת נגד אנטי-רציונלית.
+        הענקת "ערך מציאות" מופרז לתיאוריה אחת והחלתה על כל הפלחים. "מדיטציה פותרת את כל הבעיות החברתיות." "מתמטיקה מתארת את כל המציאות." העדשה החד-גונית שנטעתה באור לבן. מוביל לקיפאון &#8592; תגובת נגד אנטי-רציונלית.
+      </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: SEL כמדע קוהרנטי</div>
+        <p>ועדת יוזמ"ה של האקדמיה למדעים מגדירה SEL ככוללת <strong>136 מסגרות מושגיות מ-20 תחומים, 1,300+ "מיומנויות" שונות, ללא הגדרה מוסכמת</strong> (הודאה מפורשת במסמך). RAND (2017) מצאו אפס מחקרים ברמה 1; 75% מהמחקר מבוסס על דיווח עצמי; 66% בוצע על ידי יוצרי התוכניות עצמן.</p>
+        <p>ובכל זאת ההמלצה: "רפורמה מערכתית גורפת המתייחסת ל-SEL לא כרפורמה אלא כ'דרך חיים' חדשה שחייבת 'לחצות את כל היררכיית המערכת'."</p>
+        <p>136 מסגרות &#8800; מדע קוהרנטי. מסקנות גורפות מתוך בסיס שברירי = פטיש יציבות.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/israel-science-academy/" target="_blank">אקדמיית המדעים &#8592;</a>
       </div>
     </div>
 
+    <!-- Pattern 2 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">2</div>
@@ -756,8 +975,22 @@ footer a {
       <div class="p-body">
         ניכוס הייצוג של קבוצה, רעיון או תנועה למטרות מניפולציה. מי שמדבר "בשם" קבוצה שולט בנרטיב שלה מבלי שהקבוצה בחרה בכך.
       </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: החלפת הגדרות CASEL 2020</div>
+        <p>עד 2020, CASEL הגדירה "מודעות עצמית" כ"הכר את הרגשות שלך" ו"ניהול עצמי" כ"שלוט בדחפים שלך". מושגים שהורים תומכים בהם.</p>
+        <p>אחרי 2020 ("SEL טרנספורמטיבי"), אותם מונחים קיבלו הגדרות חדשות:</p>
+        <ul style="margin: 8px 20px; line-height: 2;">
+          <li>"מודעות עצמית" = בחינת הטיות סמויות</li>
+          <li>"ניהול עצמי" = תרגול אנטי-גזענות</li>
+          <li>זהות = דרך אינטרסקשנליות</li>
+          <li>פעולה = "התנגדות" ו"אזרחות מוכוונת-צדק"</li>
+        </ul>
+        <p>הורים שנתנו הסכמה ל"למידה רגשית-חברתית" קיבלו דבר אחר לגמרי. הייצוג של "רצון ההורים" נלכד.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/sel-research/" target="_blank">מחקר SEL &#8592;</a>
+      </div>
     </div>
 
+    <!-- Pattern 3 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">3</div>
@@ -768,8 +1001,17 @@ footer a {
       <div class="p-body">
         שימוש בפאתוס כדי להרוס לוגוס, ואז העברת כל הסמכות לאתוס — כלומר, כוח הקביעה השרירותי של הדובר. שלושת המודים של אריסטו, מנושקים.
       </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: סרטון SafeSchool — 6 דקות, 3 שלבים</div>
+        <p><strong>שלב 1 — פאתוס הורס לוגוס:</strong> הנורמות ממוסגרות כ"מגבלות חברתיות שפוגעות בנו." השאלה "האם זו עובדה?" נעלמת.</p>
+        <p><strong>שלב 2 — לוגוס מבוטל:</strong> "בדיוק כמו שיש יותר משני מינים של זכר ונקבה, כך יש יותר ממגדרים של גבר ואישה" (02:20). ערבוב קטגוריות ביולוגיות עם חברתיות ללא הבחנה. אין השוואה למסגרות חלופיות, אין אזכור שזו תיאוריה שנויה במחלוקת.</p>
+        <p><strong>שלב 3 — אתוס שולט:</strong> "יש לנו את הכוח ליצור את החברה הזו" (02:42). סמכות המציג היא הקריטריון היחיד. כיוון אקטיביסטי.</p>
+        <p>סרטון אחד, 6 דקות, מאחורי חומת תשלום שההורים לא רואים.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/safeschool/" target="_blank">SafeSchool &#8592;</a>
+      </div>
     </div>
 
+    <!-- Pattern 4 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">4</div>
@@ -778,10 +1020,32 @@ footer a {
         </div>
       </div>
       <div class="p-body">
-        מסגור <strong>כל</strong> הנורמות ככלי דיכוי ← משחרר את המבקר מלתאר חזון חיובי אי-פעם ← יוצר היררכיית ביקורת חד-כיוונית (העוין ביותר ← הפחות עוין) עם מרכז שאינו ניתן לביקורת. מנתק עבר מהווה ומעתיד. מגייס דחפים על ידי היפוך תפקיד הנורמה בריסונם.
+        מסגור <strong>כל</strong> הנורמות ככלי דיכוי &#8592; משחרר את המבקר מלתאר חזון חיובי אי-פעם &#8592; יוצר היררכיית ביקורת חד-כיוונית (העוין ביותר &#8592; הפחות עוין) עם מרכז שאינו ניתן לביקורת. מנתק עבר מהווה ומעתיד. מגייס דחפים על ידי היפוך תפקיד הנורמה בריסונם.
+      </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: UNESCO מצטטת את מרקוזה</div>
+        <blockquote class="english critical">
+          UNESCO (2022) explicitly cites Marcuse's <em>One-Dimensional Man</em> as "unfinished business."
+          <span class="source">UNESCO report, 2022</span>
+        </blockquote>
+        <p>מרקוזה טען ש"הסובלנות הריפרסיבית" — סובלנות כלפי כל הדעות — היא עצמה דיכוי, כי היא משמרת את הסטטוס קוו. במילים אחרות: <strong>הנורמה הליברלית של סובלנות היא כלי דיכוי</strong>. זהו ההיפוך הגדול בצורתו הטהורה.</p>
+        <p>הצינור המוסדי:</p>
+        <div class="pipeline">
+          <span class="pipeline-node">מרקוזה</span>
+          <span class="pipeline-arrow">&#8592;</span>
+          <span class="pipeline-node">UNESCO</span>
+          <span class="pipeline-arrow">&#8592;</span>
+          <span class="pipeline-node">SDG4</span>
+          <span class="pipeline-arrow">&#8592;</span>
+          <span class="pipeline-node">משרד החינוך</span>
+          <span class="pipeline-arrow">&#8592;</span>
+          <span class="pipeline-node">הכיתה</span>
+        </div>
+        <a class="source-link" href="https://aosshalem-dev.github.io/education-minisite/" target="_blank">חינוך ואידיאולוגיה &#8592;</a>
       </div>
     </div>
 
+    <!-- Pattern 5 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">5</div>
@@ -791,14 +1055,23 @@ footer a {
       </div>
       <div class="p-body">
         שלושה שלבים של כניעה למבני כוח לא-לגיטימיים:
-        <ol style="margin: 10px 20px; line-height: 2.2;">
-          <li><strong>אינטרס</strong> — קידום קריירה</li>
-          <li><strong>מיליה</strong> — לחץ חברתי/עמיתים</li>
-          <li><strong>זהות</strong> — השלב העמוק ביותר: פתרון דיסוננס קוגניטיבי</li>
-        </ol>
+      </div>
+      <div class="cascade">
+        <div class="cascade-step">אינטרס — קידום קריירה</div>
+        <div class="cascade-arrow">&#8595;</div>
+        <div class="cascade-step">מיליה — לחץ חברתי / עמיתים</div>
+        <div class="cascade-arrow">&#8595;</div>
+        <div class="cascade-step">זהות — פתרון דיסוננס קוגניטיבי</div>
+      </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: ועדות עירוניות</div>
+        <p>בנתוני הפרוטוקולים העירוניים, הדפוס חוזר: חברי מועצה מצביעים בעד יוזמות שלא הבינו לעומק (<strong>אינטרס</strong> — לא להיראות מתנגדים). עובדי העירייה מיישמים את ההנחיות (<strong>מיליה</strong> — לחץ מקצועי). עם הזמן, המיישמים עצמם מאמינים בתוכן (<strong>זהות</strong>).</p>
+        <p>מסמך יוצמ"ה מנחה: "תקשורת עם הורים חייבת להיות ברורה כדי שההבנה תוביל <strong>להפחתת ההתנגדות</strong> ולקידום שותפות." תרגום: מסגרו את האג'נדה כך שמי שיתנגד לא יבין שיש מה להתנגד לו.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/shefi-research/" target="_blank">מחקר שפ"י &#8592;</a>
       </div>
     </div>
 
+    <!-- Pattern 6 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">6</div>
@@ -809,8 +1082,20 @@ footer a {
       <div class="p-body">
         נאמנות שבטית למונח ("התנגדות לדיכוי") שההגדרה שלו נשלטת על ידי מישהו אחר. כניעות תודעה טהורה. אתה חושב שאתה נאמן לרעיון, אבל הרעיון משנה את משמעותו מתחת לרגליך.
       </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: "מגדר" בסרטון SafeSchool</div>
+        <p>באותו סרטון בן 6 דקות, המונח "מגדר" משרת הגדרות סותרות:</p>
+        <ul style="margin: 8px 20px; line-height: 2;">
+          <li><strong>ציסג'נדר:</strong> מגדר שמתאים ל"מה שהחברה נתנה" — כלומר מין ביולוגי הוא מבנה חברתי</li>
+          <li><strong>טרנסג'נדר:</strong> אי-התאמה בין מין לידה ל"מגדר שהחברה הגדירה" — כלומר מין ביולוגי הוא ממשי</li>
+        </ul>
+        <p>הסתירה לא נפתרת. תלמיד שנאמן ל"מגדר" נאמן למונח ששולט בו מישהו אחר, כי ההגדרה משתנה לפי הצורך.</p>
+        <p>באטלר עצמה כתבה: "ריבוי המינים הבלתי-מוגבל כרוך בהכרח בשלילת המין כשלעצמו." המטרה היא פירוק הקטגוריה.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/safeschool/" target="_blank">SafeSchool &#8592;</a>
+      </div>
     </div>
 
+    <!-- Pattern 7 -->
     <div class="pathology-detail">
       <div class="p-header">
         <div class="p-num">7</div>
@@ -821,10 +1106,569 @@ footer a {
       <div class="p-body">
         קריסת תחומים נפרדים (מוסרי, רציונלי, אקדמי) לאחד. חיסול ביקורת רציונלית "בשם המוסר" וביקורת מוסרית "בשם המומחיות". הסרת הבלמים הפנימיים של כל תחום.
       </div>
+      <div class="case-study">
+        <div class="case-study-label">מקרה בוחן: SEL קורס שלוש סמכויות</div>
+        <p>במסגרת SEL, שלוש סמכויות נפרדות קורסות:</p>
+        <ul style="margin: 8px 20px; line-height: 2;">
+          <li><strong>סמכות רציונלית</strong> (ראיות) — נסגרת: "אתה לא יכול לבקר את זה כי זו עמדה מוסרית"</li>
+          <li><strong>סמכות מוסרית</strong> (ערכים) — נסגרת: "אתה לא יכול לבקר את זה כי זה מבוסס מחקר"</li>
+          <li><strong>סמכות אקדמית</strong> (מומחיות) — נסגרת: "אתה לא יכול לבקר כי אתה לא בתחום"</li>
+        </ul>
+        <p>כל ביקורת נחסמת באחד המסלולים. התוצאה: אין בלמים פנימיים. אותו גורם קובע מה נכון, מה מוסרי, <strong>ומה ראוי למימון</strong>.</p>
+        <blockquote class="english critical">
+          "CASEL's core SEL attributes include 'disrupting and resisting inequities.'"
+          <span class="source">CASEL, 2020 revision</span>
+        </blockquote>
+        <p>זו ניסוח מרקסיסטי, לא חינוכי. אבל מי שמצביע על כך נחסם בשלושת המסלולים בו-זמנית.</p>
+        <a class="source-link" href="https://aosshalem-dev.github.io/sel-research/" target="_blank">מחקר SEL &#8592;</a>
+      </div>
+    </div>
+
+    <!-- Cross-reference table -->
+    <h3>מטריצת פתולוגיה: איפה כל דפוס מופיע</h3>
+    <div style="overflow-x: auto;">
+    <table class="cross-table">
+      <thead>
+        <tr>
+          <th>דפוס</th>
+          <th>SEL</th>
+          <th>SafeSchool</th>
+          <th>חינוך-UNESCO</th>
+          <th>פרוטוקולים עירוניים</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. פטיש יציבות</strong></td>
+          <td>136 מסגרות כמדע קוהרנטי</td>
+          <td>מגדר כעובדה מוגמרת</td>
+          <td>תוכניות כ"שיפור"</td>
+          <td>מומחיות כניטרלית</td>
+        </tr>
+        <tr>
+          <td><strong>2. לכידת ייצוג</strong></td>
+          <td>CASEL חוטפת "למידה רגשית"</td>
+          <td>SafeSchool טוענת לפלטפורמה ניטרלית</td>
+          <td>UNESCO בעלת ההגדרה</td>
+          <td>ועדות טוענות ל"מעורבות"</td>
+        </tr>
+        <tr>
+          <td><strong>3. היפוך שכנוע</strong></td>
+          <td>פאתוס (מגבלות פוגעות) &#8594; אתוס</td>
+          <td>פאתוס (גיוון) &#8594; אתוס (מציג)</td>
+          <td>פאתוס (עוול) &#8594; אתוס</td>
+          <td>פאתוס (ייצוג) &#8594; אתוס</td>
+        </tr>
+        <tr>
+          <td><strong>4. ההיפוך הגדול</strong></td>
+          <td>נורמות = דיכוי</td>
+          <td>קטגוריות מסורתיות = מגבלות</td>
+          <td>כל מבנה מסורתי מזיק</td>
+          <td>"התקדמות" הופכת נורמות</td>
+        </tr>
+        <tr>
+          <td><strong>5. מפל כניעה</strong></td>
+          <td>תמריץ מורים &#8594; לחץ &#8594; זהות</td>
+          <td>פגיעות תלמידים &#8594; עמיתים &#8594; זהות</td>
+          <td>משרות &#8594; קריירה &#8594; אמונה</td>
+          <td>מעמד עירוני &#8594; רשתות &#8594; זהות</td>
+        </tr>
+        <tr>
+          <td><strong>6. מושגים נזילים</strong></td>
+          <td>"מיומנויות" (לא מוגדר)</td>
+          <td>"מגדר" (הגדרה גמישה)</td>
+          <td>"מעורבות", "אחריות"</td>
+          <td>"השתתפות", "גיוון"</td>
+        </tr>
+        <tr>
+          <td><strong>7. איחוד סמכויות</strong></td>
+          <td>אקדמי + מוסרי קורסים</td>
+          <td>חינוכי + אקטיביסטי קורסים</td>
+          <td>חינוכי + אידיאולוגי קורסים</td>
+          <td>פוליטי + מומחיות קורסים</td>
+        </tr>
+      </tbody>
+    </table>
     </div>
   </section>
 
-  <!-- Applied -->
+  <!-- ═══════════ Gnostocracy ═══════════ -->
+  <section id="gnostocracy">
+    <h2>גנוסטוקרטיה: שלטון יודעי-הסוד</h2>
+    <p>המושג המרכזי שמחבר את כל המנגנונים — ההבחנה בין שני סוגי ידע:</p>
+
+    <div class="via-box positiva">
+      <h4>ידע דיאגנוסטי (dia + gnosis = "דרך דרך ידע")</h4>
+      <ul style="margin: 10px 20px; line-height: 2.2;">
+        <li>נבנה מנתונים אמפיריים הנגישים לכל</li>
+        <li>מעובד דרך שיח רציונלי משותף</li>
+        <li>כפוף לאתגור, תיקון והפרכה</li>
+        <li>דורש <strong>הדדיות</strong> — שפה משותפת, כללים ברורים, השתתפות שווה</li>
+      </ul>
+    </div>
+
+    <div class="via-box negativa">
+      <h4>ידע גנוסטי</h4>
+      <ul style="margin: 10px 20px; line-height: 2.2;">
+        <li>נטען על ידי מעטים שעברו "תהליך" מיוחד</li>
+        <li>לא כפוף לאתגור רציונלי רגיל</li>
+        <li>מעניק סמכות ליודע, לא לראיה</li>
+        <li>פועל דרך שלוש טכניקות ליבה:</li>
+      </ul>
+      <ol style="margin: 8px 30px; line-height: 2.2;">
+        <li><strong>פולחן ערכים מרוקנים</strong> — שיתוף פעולה עם ערכים ליברליים (אוניברסליות, סובלנות, קיימות) וריקונם ממשמעותם המקורית</li>
+        <li><strong>ייצוג שקרי של אוכלוסיות</strong> — טענה לדבר בשם קבוצות תוך שימוש בהן כמגן</li>
+        <li><strong>ביקורת חד-כיוונית</strong> — הגנוסטוקרט יכול לבקר אחרים אבל חסין מפני ביקורת</li>
+      </ol>
+    </div>
+
+    <div class="meaning">
+      <div class="meaning-label">שורשים</div>
+      כתות גנוסטיות קדומות האמינו שהעולם החומרי הוא כלא והפכו את סיפור גן העדן (הנחש כמשחרר). המקבילה המודרנית: החברה היא כלא של דיכוי, ו"התיאורטיקן הביקורתי" הוא הנחש המציע ידע משחרר.
+    </div>
+  </section>
+
+  <!-- ═══════════ Mechanisms ═══════════ -->
+  <section id="mechanisms">
+    <h2>המנגנונים: איך זה בעצם עובד</h2>
+
+    <div class="power-pattern">
+      <h4>אלכימיית המילים — מילות שליטה</h4>
+      <p>מרקוזה תיאר — וחי — הגדרה-מחדש מכוונת של מושגי מפתח:</p>
+      <div style="overflow-x: auto;">
+      <table class="cross-table">
+        <thead>
+          <tr><th>מונח מקורי</th><th>הגדרה מרקסיסטית מחדש</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>דמוקרטיה</strong></td><td>"דמוקרטיה אמיתית" — התוצאה האוטופית <em>אחרי</em> המהפכה</td></tr>
+          <tr><td><strong>סובלנות</strong></td><td>"סובלנות משחררת" — סובלנות לשמאל, אי-סובלנות לימין</td></tr>
+          <tr><td><strong>חשיבה ביקורתית</strong></td><td>"פדגוגיה ביקורתית" — טענות נבחנות לא לפי אמת אלא כ"ביטויי כוח"</td></tr>
+          <tr><td><strong>גיוון</strong></td><td>דרך שרשרת הגדרות-מחדש, מגיעה ל: "כולם ניאו-מרקסיסטים"</td></tr>
+          <tr><td><strong>הכלה</strong></td><td>הדרת כל מי שמערער על המסגרת</td></tr>
+          <tr><td><strong>שוויון</strong></td><td>לא שוויון הזדמנויות אלא שוויון תוצאות מהונדס</td></tr>
+          <tr><td><strong>מדע</strong></td><td>כלי של הגמוניה "גברית אירופית לבנה"; מתמטיקה = "לבנוּת"</td></tr>
+          <tr><td><strong>ביטחון</strong></td><td>הגנה מפני מפגש עם אי-הסכמה</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>הטכניקה: קח מילה עם קונוטציות חיוביות חזקות, רוקן אותה ממשמעותה, מלא אותה מחדש בתוכן אידיאולוגי, ופרוס אותה כך שכל מי שמתנגד למשמעות <em>החדשה</em> נראה כמתנגד לערך <em>המקורי</em> החיובי.</p>
+      <p><strong>מילות שליטה</strong> — מונחים חיוביים מספיק שאף אחד לא יכול להתנגד להם בפומבי, אך מעורפלים מספיק כדי להתמלא בכל תוכן. "קיימות", "צדק חברתי", "חינוך טרנספורמטיבי" — מי ששולט באותיות הקטנות של מונחים אלה שולט בחברה.</p>
+    </div>
+
+    <div class="power-pattern">
+      <h4>מודל הווירוס — לא מטאפורה</h4>
+      <blockquote class="english critical">
+        "This paper theorizes that one future pedagogical priority of women's studies is to train students not only to master a body of knowledge but also to serve as symbolic 'viruses' that infect, unsettle, and disrupt traditional and entrenched fields... we then investigate how both women's studies and the spread of actual viruses (e.g., Ebola, HIV) produce similar kinds of emotional responses in others."
+        <span class="source">Breanne Fahs &amp; Michael Karger, "Women's Studies as Virus," Arizona State University, 2016</span>
+      </blockquote>
+      <p>המנגנון חוזר על דפוס ויראלי ממשי:</p>
+      <ol style="margin: 10px 20px; line-height: 2.2;">
+        <li>הווירוס לא יכול להתרבות עצמאית — הוא צריך תא מארח</li>
+        <li>הוא מציג חלבוני פנים הדומים לחומרי הזנה של התא (רפורמה, צדק, שוויון, הכלה)</li>
+        <li>ברגע שנכנס, הוא חוטף את מכונת התא לייצור עותקים של עצמו במקום המוצרים המקוריים</li>
+        <li>התא הנגוע מפסיק למלא את תפקידו והופך למפעל וירוסים</li>
+        <li>מערכת החיסון של המארח (חשיבה ביקורתית, ביקורת עמיתים, אחריותיות מוסדית) מדוכאת</li>
+      </ol>
+    </div>
+
+    <div class="power-pattern">
+      <h4>הלבנת רעיונות</h4>
+      <p>האנלוגיה (מ-Bret Weinstein): היחס בין אקטיביסטים לאקדמיה דומה ליחס בין ארגון פשע לעסק לגיטימי המשמש להלבנת הון.</p>
+      <ol style="margin: 10px 20px; line-height: 2.2;">
+        <li><strong>שלב 1:</strong> אקטיביסט מפיק טענה רדיקלית ("מדע מערבי הוא עליונות לבנה")</li>
+        <li><strong>שלב 2:</strong> מחלקה אקדמית מפרסמת כ"מאמר שפיט" (ביקורת עמיתים בתוך שדה שבוי)</li>
+        <li><strong>שלב 3:</strong> המאמר מצוטט במסמכי מדיניות ותקשורת: "מחקר מראה ש..."</li>
+        <li><strong>שלב 4:</strong> מדיניות הופכת לדרישה מוסדית (הצהרות DEI, הכשרות, קריטריוני גיוס)</li>
+        <li><strong>שלב 5:</strong> כל מי שמתנגד למדיניות מתנגד ל"שיטות עבודה מבוססות מחקר"</li>
+      </ol>
+    </div>
+
+    <div class="power-pattern">
+      <h4>דיקטטורת האותיות הקטנות</h4>
+      <p>17 יעדי הפיתוח בר-הקיימא של האו"ם הם שאיפות אמורפיות ("מיגור עוני בכל צורותיו") שנשמעות אצילי אך משאירות את כל פרטי היישום בלתי-מוגדרים. מי שכותב את האותיות הקטנות מקבל כוח שרירותי:</p>
+      <ul style="margin: 10px 20px; line-height: 2;">
+        <li>אם "עוני רוחני" נחשב — מיגור יכול להיות כפיית דת גלובלית</li>
+        <li>אם "עוני יחסי" נכלל — זו אג'נדת חלוקה מחדש מרקסיסטית</li>
+        <li>אם "עוני אפיסטמי" נכלל — אוניברסיטאות חייבות לוותר על חופש אקדמי</li>
+      </ul>
+      <p><strong>המקבילה ההיסטורית:</strong> "בולשביק" פירושו "רוב" — המפלגה טענה לקונצנזוס בהיותה מיעוט. באופן דומה, Agenda 2030 טוענת לתמיכת "193 מדינות" ביעדים שפרטי יישומם נכתבו על ידי קבוצה קטנה.</p>
+    </div>
+
+    <h3>דינמיקות פסיכולוגיות</h3>
+
+    <div class="power-pattern">
+      <h4>ביקורתיות פתולוגית — התשלום הפסיכולוגי</h4>
+      <p>המונח (טבע על ידי שלם) מתאר ביקורת על חברה שמדלגת על ניתוח עמוק ורב-ממדי. מאפייניה:</p>
+      <ul style="margin: 10px 20px; line-height: 2.2;">
+        <li><strong>חד-ממדית:</strong> אינה דורשת הבנה של איך חברה באמת עובדת</li>
+        <li><strong>בלתי-תלויית-גיל:</strong> כל אחד בכל גיל יכול להפעיל אותה</li>
+        <li><strong>מחמיאה-עצמית:</strong> מבטלת ענווה, הכרת תודה, הדרגתיות, עומק וזהירות</li>
+        <li><strong>ממכרת:</strong> מחליפה עבודה מוסרית פנימית בהצגת מוסר חיצונית</li>
+      </ul>
+      <div class="highlight-box">
+        "אני ביקורתי, לכן אני מוסרי" — קיצור הדרך המהיר ביותר לעליונות מוסרית שאי-פעם נוסח.
+      </div>
+    </div>
+
+    <div class="power-pattern">
+      <h4>מבנה הכת</h4>
+      <ol style="margin: 10px 20px; line-height: 2.4;">
+        <li><strong>השפעה היפנוטית של טקסטים</strong> — פענוח טקסטים סתומים מכוון (דרידא, באטלר, לאקאן) יוצר תחושת שייכות לסדר עילית: "אחרי שפיצחת אותם, אתה מרגיש שאתה חבר בסדר מכובד"</li>
+        <li><strong>חזון מול ריקנות</strong> — בעידן חילוני, חומרני, חסר-טרנסצנדנציה, האידיאולוגיה מספקת חזון מרגש ותחושת משמעות</li>
+        <li><strong>פשטנות אחרי מורכבות</strong> — אחרי עמל להבין תיאוריה צפופה, המוח משתוקק למנוחה במסקנות פשטניות: "אחרי שהשקעת כל כך הרבה מאמץ... אתה כמה לנוח בחיק פשטנות כזו." הבינארי מדכא/מדוכא מנחם פסיכולוגית אחרי התעמתות עם הגל</li>
+        <li><strong>הדחף לכוח ולהרס</strong> — סיפוק הרצון האדיפלי הנצחי למרד נגד הסדר הקיים</li>
+        <li><strong>שבטיות ועליונות</strong> — בעידן בודד ומנוכר, התנועה מציעה שייכות, זהות ותחושת עליונות מוסרית</li>
+        <li><strong>ענישה ורדיקליזציה</strong> — צנזורה, ביטול ופחד מרתיעים חולקים: "מי יעז לומר שהמציאות מורכבת?... מי שלא רוצה לאבד חברים או פרנסה חייב לשתוק"</li>
+      </ol>
+    </div>
+
+    <div class="power-pattern">
+      <h4>ערעור זהות כשיטה פדגוגית</h4>
+      <p>פדגוגיה ביקורתית (פריירה/ג'ירו) דורשת מפורשות שכל שיעור:</p>
+      <ol style="margin: 10px 20px; line-height: 2.2;">
+        <li><strong>יערער את הזהות הקיימת</strong> — ייצור דיסוננס קוגניטיבי</li>
+        <li><strong>ינהל את המשבר</strong> — ינחה את התלמיד דרך המצוקה</li>
+        <li><strong>ייצא לכיוון "פעלתנות"</strong> — התלמיד יוצא כ"סוכן שינוי" מיושר עם האידיאולוגיה</li>
+      </ol>
+      <blockquote class="critical">
+        "למידה אמיתית מערערת זהות, יוצרת משבר, ותחושות מצוקה הן ראיה להצלחת התהליך."
+        <span class="source">מורה בבית הספר ליד"ע, בתגובה לאתגור</span>
+      </blockquote>
+      <p>ההבדל: <strong>חינוך</strong> מציג מידע וסומך על התלמיד לשלב אותו בחירות. <strong>מניפולציה</strong> מהנדסת משבר פסיכולוגי ומנהלת את פתרונו לכיוון תוצאה קבועה מראש.</p>
+    </div>
+
+    <div class="power-pattern">
+      <h4>הכפל הכפול (Double Bind)</h4>
+      <p>המלכודת הפסיכולוגית ליחידים בתוך מוסדות שבויים:</p>
+      <div class="concept-grid">
+        <div class="concept-card">
+          <div class="concept-name">ציות</div>
+          <div class="concept-desc">שמירה על מעמד חברתי וקריירה. דיסוננס קוגניטיבי. הפנמה הדרגתית לפתרון הדיסוננס (סינדרום שטוקהולם).</div>
+        </div>
+        <div class="concept-card">
+          <div class="concept-name">התנגדות</div>
+          <div class="concept-desc">תיוג מוסרי (גזען, טרנספוב). סיכון קריירה. בידוד חברתי. הופך לסיפור אזהרה שמחזק ציות של אחרים.</div>
+        </div>
+        <div class="concept-card">
+          <div class="concept-name">עזיבה</div>
+          <div class="concept-desc">המוסד הופך הומוגני יותר אידיאולוגית. הממותנים שנשארו מתמודדים עם לחץ חזק יותר. הסלקציה מאיצה רדיקליזציה.</div>
+        </div>
+      </div>
+      <p><strong>כל שלוש האפשרויות מועילות לאידיאולוגיה.</strong> האפשרות היחידה שמפסידה עבור המערכת היא התנגדות מתואמת — שדורשת בדיוק את סוג התשתית המוסדית שהאידיאולוגיה כבר שבתה.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ In Their Own Words ═══════════ -->
+  <section id="words">
+    <h2>במילים שלהם</h2>
+    <p>מקורות ראשוניים — לא פרשנות של מבקרים, אלא הדברים כפי שהם עצמם כתבו ואמרו:</p>
+
+    <h3>מרקס — היסוד</h3>
+    <blockquote class="english critical">
+      "Religion, family, state, law, morality, science, art, etc., are only particular modes of production... The positive transcendence of private property... is therefore the positive transcendence of all estrangement."
+      <span class="source">Economic and Philosophic Manuscripts of 1844</span>
+    </blockquote>
+    <p>מרקס הגדיר את המטרה כ<em>כל</em> מוסד של החברה האזרחית — לא רק קפיטליזם. "קניין פרטי" כלל דת, משפחה, מוסר, מדע ואמנות. הפרויקט הוא טוטאלי.</p>
+
+    <blockquote class="english critical">
+      "Communism is the riddle of history solved, and it knows itself to be this solution."
+      <span class="source">Economic and Philosophic Manuscripts of 1844</span>
+    </blockquote>
+    <p>זו לא השערה מדעית — זו הצהרת אמת שנגלתה. טענה מדעית אומרת "זו אולי התשובה, והנה הראיות." טענה דתית אומרת "זו <em>היא</em> התשובה, והיא <em>יודעת עצמה</em> כזו." מרקסיזם הוא תיאולוגיה שלובשת חלוק מעבדה.</p>
+
+    <h3>מרקוזה — האסטרטג</h3>
+    <blockquote class="english critical">
+      "Liberating tolerance, then, would mean intolerance against movements from the Right and toleration of movements from the Left."
+      <span class="source">Repressive Tolerance, 1965</span>
+    </blockquote>
+    <p>מרקוזה תיאר במפורש את מה שאנחנו מכנים היום "דה-פלטפורמינג" ו"קנסלינג". זה לא עיוות של רעיונותיו — <strong>זה הרעיון עצמו</strong>.</p>
+
+    <blockquote class="english critical">
+      "The long-range power of the black rebellion is further threatened by the deep division within this class (the rise of a Negro bourgeoisie)..."
+      <span class="source">An Essay on Liberation, 1969</span>
+    </blockquote>
+    <p>הדאגה של מרקוזה לשחורים באמריקה הייתה <strong>אסטרטגית, לא הומניטרית</strong>. הוא <em>דאג</em> מפני שחורים שיהפכו שגשגניים כי זה יחליש את התועלת שלהם ככוח מערער. הוא הבחין: אוכלוסיות שחורות הן "כוח מרדני" — דלק לערעור יציבות, שינוהל על ידי הנהגה אינטלקטואלית.</p>
+
+    <blockquote class="english critical">
+      "Liberation presupposes changes in this biological dimension, that is to say, different instinctual needs, different reactions to pleasure and pain, to beauty and ugliness."
+      <span class="source">An Essay on Liberation, 1969</span>
+    </blockquote>
+    <p>הפרויקט הוא לא רפורמה פוליטית — הוא <strong>הנדסה של סוג חדש של אדם</strong> עם דחפים שונים. זה מסביר מדוע תנועות עכשוויות מתמקדות בילדים ובמתבגרים: הם רגישים יותר לתכנות מחדש של דחפים.</p>
+
+    <h3>באטלר — הפורקת</h3>
+    <blockquote class="english critical">
+      "The limitless proliferation of sexes, however, logically entails the negation of sex as such."
+      <span class="source">Gender Trouble, 1990</span>
+    </blockquote>
+    <p>ריבוי זהויות המגדר אינו עניין של הכלה — זו <strong>אסטרטגיה מכוונת</strong>. אם מספר המינים שווה למספר הפרטים, "מין" מפסיק להתקיים כקטגוריה. המטרה היא הרס הקטגוריה, לא הרחבתה.</p>
+
+    <h3>באילי — חשיפת המנגנון</h3>
+    <blockquote class="english critical">
+      "Critical pedagogy regards the claims that students make in response to social-justice issues not as propositions to be assessed for their truth value, but as expressions of power that function to reinscribe and perpetuate social inequalities."
+      <span class="source">Alison Bailey, Hypatia, 2017</span>
+    </blockquote>
+    <p>ההבחנה מפורשת ומכוונת. במסגרת המרקסיסטית, מה שאתה אומר לא נבחן לפי אם זה <em>נכון</em> — אלא לפי <em>כוח</em> של מי הוא משרת.</p>
+    <p>באילי מפרשת שאלות של סטודנט מבולבל כביטויי גזענות:</p>
+    <ul style="margin: 10px 20px; line-height: 2;">
+      <li>"אני לא רוצה להיות גזען" &#8594; "אני רוצה להחזיר את השיחה לנוחות של הלבן"</li>
+      <li>"מה אתה רוצה שאגיד?" &#8594; "אני רוצה למקם את עצמי כמתקן, כמיסיונר"</li>
+      <li>"מה אני יכול לעשות?" &#8594; "נרקיסיזם לבן"</li>
+    </ul>
+    <p><strong>המערכת בנויה כך שאף תגובה אינה מקובלת.</strong> זוהי ההגדרה התפעולית של מערכת אידיאולוגית סגורה, בלתי-ניתנת-להפרכה.</p>
+
+    <h3>UNESCO — הרכב המוסדי</h3>
+    <blockquote class="english critical">
+      "We now need to re-read this [Marcuse's One-Dimensional Man], because the change that was called for, has failed to materialize."
+      <span class="source">UNESCO document on sustainability and higher education, 2022</span>
+    </blockquote>
+    <p>UNESCO ממקמת עצמה רשמית כממשיכה את פרויקט מרקוזה. זו לא אשמה באסוציאציה — זו הצהרת ייחוס אינטלקטואלי עצמית.</p>
+
+    <blockquote class="english critical">
+      "HEIs must refuse to engage in research that supports non-sustainable practices."
+      <span class="source">UNESCO, 2022</span>
+    </blockquote>
+    <p>חופש אקדמי — זכות החוקרים ללכת אחרי ראיות לאן שהן מובילות — ייבוטל. מחקר שעשוי להגיע למסקנות שאינן תואמות לאג'נדה חייב להימנע.</p>
+
+    <h3>ג'ירו ופריירה — צינור החינוך</h3>
+    <blockquote class="english critical">
+      "I think it really started in conversations with Paulo. Because we rejected the principle of radical pedagogy. His point was that however important the term was, it had an exclusive weight that most teachers couldn't make the leap to identify with. So they thought 'critical' was much more interesting."
+      <span class="source">Henry Giroux</span>
+    </blockquote>
+    <p>"פדגוגיה ביקורתית" היא <strong>מיתוג מחדש של "פדגוגיה רדיקלית"</strong>. התוכן לא השתנה — רק התווית. מתועד במילים של ג'ירו עצמו.</p>
+
+    <blockquote>
+      "הנרי ג'ירו הוא אכן מניפולטור פרוגרסיבי ופוסט-מודרני שאין לו גרם של כבוד לביסוס הרציונלי של אמת וצדק... עמדתי ושאלתי מדוע אדם רציונלי צריך להעדיף את עמדותיו על פני אחרות, מכיוון שלא נתן להן שום תמיכה דרך היגיון לוגי או ראיות עובדתיות. והוא ענה לי בשחצנות יהירה שאין לו כל מחויבות לרציונליות."
+      <span class="source">פרופ' נמרוד אלוני, כיסא UNESCO במכללת הקיבוצים — תומך בחינוך פרוגרסיבי שנדהם מספיק כדי לתעד</span>
+    </blockquote>
+
+    <h3>יישום ישראלי — הרמה הסמויה</h3>
+    <blockquote class="critical">
+      "יש עבודה ברמה הגלויה ויש עבודה ברמה הסמויה. זו עבודה סובברסיבית לפעמים."
+      <span class="source">גליה זלמנסון, צוות המרכז לפדגוגיה ביקורתית, מכללת הקיבוצים</span>
+    </blockquote>
+    <blockquote class="critical">
+      מורה יכול לבצע "מהפכה קומוניסטית בכיתה" בלי שהורים או תלמידים שמים לב.
+      <span class="source">ניר מיכאלי, ראש המזכירות הפדגוגית לשעבר (התפקיד הפדגוגי הבכיר ביותר בישראל)</span>
+    </blockquote>
+
+    <h3>הצינור המוסדי בישראל</h3>
+    <div class="card">
+      <div class="pipeline" style="flex-direction: column; align-items: center;">
+        <span class="pipeline-node">UNESCO (מדיניות גלובלית ומימון)</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">כיסא UNESCO במכללת הקיבוצים (פרופ' אלוני)</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">המרכז לפדגוגיה ביקורתית (אותו מוסד)</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">תוכניות הכשרת מורים</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">מכון מופ"ת (פיתוח מורים)</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">הכיתה הישראלית</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">המלצות משרד החינוך</span>
+        <span class="pipeline-arrow">&#8595;</span>
+        <span class="pipeline-node">האקדמיה למדעים (המלצות יוזמ"ה על SEL)</span>
+      </div>
+      <p style="margin-top:14px; font-size:0.95em; color:#666;">כל צומת נראה עצמאי, אבל כולם חולקים כוח אדם, מימון ומסגרת תיאורטית.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ The Mirror ═══════════ -->
+  <section id="mirror">
+    <h2>המראה: הימין ה"ווק"</h2>
+    <p>ה"ימין הווק" אינו ההפך של השמאל הווק — הוא <strong>תמונת מראה</strong> שלו, שמיוצרת על ידי אותן דינמיקות:</p>
+
+    <div style="overflow-x: auto;">
+    <table class="cross-table">
+      <thead>
+        <tr><th>מאפיין</th><th>שמאל ווק</th><th>ימין ווק</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>אויב</strong></td><td>לבנוּת, פטריארכיה, קפיטליזם</td><td>אליטות, גלובליסטים, "הממסד"</td></tr>
+        <tr><td><strong>שיטה</strong></td><td>תיוג מוסרי (גזען, טרנספוב)</td><td>תיוג מוסרי (בוגד, גלובליסט)</td></tr>
+        <tr><td><strong>אפיסטמולוגיה</strong></td><td>"חוויה חיה" גוברת על ראיות</td><td>"שכל ישר" גובר על ראיות</td></tr>
+        <tr><td><strong>יחס לאמת</strong></td><td>אמת = מבנה חברתי משרת כוח</td><td>אמת = מה שהממסד מכחיש</td></tr>
+        <tr><td><strong>קהילה</strong></td><td>זהות שבטית סביב קורבנות</td><td>זהות שבטית סביב רדיפה</td></tr>
+        <tr><td><strong>בלתי-ניתן-להפרכה</strong></td><td>אי-הסכמה = פריבילגיה</td><td>אי-הסכמה = שטיפת מוח</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="card">
+      <p>הספירלה: כל צד מגביל סמכות מוסרית &#8594; הצד השני חייב להתאים את העוצמה הרגשית &#8594; כל הסלמה מאשרת את הנרטיב של הצד השני &#8594; הממותנים נדחקים החוצה &#8594; המשתתפים נבררים יותר ויותר לקיצוניות &#8594; <strong>המרחב לשיח מבוסס-ראיות נעלם</strong>.</p>
+    </div>
+
+    <div class="meaning">
+      <div class="meaning-label">התובנה המפתח</div>
+      <strong>זו לא בעיה פוליטית. זו משבר אפיסטמולוגי</strong> — התמוטטות באופן שבו חברה קובעת מה אמת, מה מוצדק, ולמי יש סמכות להחליט. המאבק אינו בין שמאל לימין. הוא בין מי שמאמין שטענות חייבות <em>להיות מפורטות, מוסברות ומוצדקות</em> (התקן הליברלי) לבין מי שמאמין שטענות שואבות סמכות מ<em>זהות הטוען</em> (התקן הגנוסטי).
+    </div>
+  </section>
+
+  <!-- ═══════════ The Synthesis ═══════════ -->
+  <section id="synthesis">
+    <h2>הסינתזה: שרשרת סיבתית מלאה</h2>
+
+    <ol class="principles">
+      <li><strong>ליברליזם יוצר ואקום משמעות</strong> — על ידי אספקת מסגרת ללא תוכן</li>
+      <li><strong>מרקסיזם עובר מוטציה</strong> — מכלכלה לתרבות אחרי כישלון אמפירי</li>
+      <li><strong>המוטציה מציעה פסאודו-דת</strong> — משמעות, זהות, קהילה, עליונות מוסרית — בעלות אפסית</li>
+      <li><strong>מסתירה את עצמה</strong> — ספקנות פוסט-מודרנית (פינוי השטח) + אלכימיית מילים (חטיפת מונחים חיוביים)</li>
+      <li><strong>שובה את האקדמיה</strong> — המוסד היחיד שמכשיר את כוח האדם של כל המוסדות</li>
+      <li><strong>האקדמיה מלבינה רעיונות רדיקליים</strong> &#8594; מדיניות, חינוך, תקשורת, גופים בינלאומיים</li>
+      <li><strong>אי-ניתנות-להפרכה</strong> — מונעת תיקון פנימי; כל אתגור ממוסגר כהוכחה לתזה</li>
+      <li><strong>תיוג מוסרי</strong> — מונע אתגור חיצוני; עלות ההתנגדות עולה על עלות הציות</li>
+      <li><strong>השמאל הפופולרי משמש כמגן</strong> — לא מסוגל להבחין בין רפורמה להרס</li>
+      <li><strong>שאננות מוסדית</strong> — מניחה שמנגנוני תיקון עצמי עדיין עובדים; הם לא</li>
+      <li><strong>הימין הווק צץ כתמונת מראה</strong> — באותה לוגיקה מבנית</li>
+      <li><strong>ספירלת המוות מואצת</strong> — כל צד מאשר את הקיצוניות של האחר, דוחק את המרכז</li>
+    </ol>
+  </section>
+
+  <!-- ═══════════ The Antidote ═══════════ -->
+  <section id="antidote">
+    <h2>התרופה</h2>
+
+    <div class="axiom-box">
+      <div class="axiom-text">מי מינה אותך? מה בדיוק התוכנית? איך בדיוק זה אמור לעזור?</div>
+      <div class="axiom-explain">
+        הקריפטונייט של הגנוסטוקרטיה.<br>
+        שלוש שאלות שהורסות את המנגנון כי הן דורשות את מה שלאידיאולוגיה אין.
+      </div>
+    </div>
+
+    <p>או באופן רחב יותר: <strong>פרט, הסבר, הצדק</strong>. זה קטלני לאידיאולוגיה כי:</p>
+    <ul style="margin: 10px 20px; line-height: 2.2;">
+      <li>דורש <strong>תוכן חיובי</strong> — לאידיאולוגיה אין כזה, רק הרס</li>
+      <li>דורש <strong>אחריותיות</strong> — האידיאולוגיה נשענת על אנונימיות והפשטה</li>
+      <li>דורש <strong>ראיות</strong> — האידיאולוגיה דחתה במפורש סטנדרטים אמפיריים</li>
+      <li>דורש <strong>שקיפות</strong> — האידיאולוגיה פועלת דרך עמימות ו"אותיות קטנות"</li>
+    </ul>
+
+    <h3>חמישה עקרונות שיקום</h3>
+    <div class="diagnostic">
+      <h4>1. שחזור הדדיות</h4>
+      <p>עקרון היסוד הנגדי: שפה משותפת, כללים ברורים הידועים לכל, המאפשרים אינטראקציה שווה.</p>
+    </div>
+    <div class="diagnostic">
+      <h4>2. דרישת ספציפיות</h4>
+      <p>עמימות היא החמצן של מניפולציה אידיאולוגית. ספציפיות חונקת אותה. <strong>מי?</strong> מינה אותך כנציג. <strong>מה?</strong> בדיוק התוכנית. <strong>איך?</strong> בדיוק זה אמור לעזור. <strong>מה ראיה?</strong> תומכת בטענה. <strong>מה יפריך?</strong> את התיאוריה.</p>
+    </div>
+    <div class="diagnostic">
+      <h4>3. הבחנה בין רפורמה להרס</h4>
+      <p><strong>תנועת רפורמה</strong> מבקשת תיקונים ספציפיים, מוגדרים חיובית, בתוך המסגרת הקיימת. <strong>תנועה מרקסיסטית</strong> דורשת הרס מערכתי כללי ללא הגדרה חיובית. המבחן: האם לתנועה יש <em>תוכנית ספציפית, ניתנת-ליישום</em> שאפשר להעריך לגופה? או שהיא דורשת הרס קודם ומבטיחה לחשוב על השאר אחר כך?</p>
+    </div>
+    <div class="diagnostic">
+      <h4>4. בנייה מחדש של מערכות חיסון מוסדיות</h4>
+      <p>הערכה מבוססת-ראיות (לא מבוססת-זהות). גיוון נקודות מבט אמיתי בגיוס ובביקורת עמיתים. שקיפות לגבי שיטות פדגוגיות ומטרות. אחריותיות על תוצאות, לא רק כוונות. הגנה על מחלוקת כהכרח תפקודי.</p>
+    </div>
+    <div class="diagnostic">
+      <h4>5. מענה לוואקום המשמעות</h4>
+      <p>הפגיעות של הליברליזם ללכידה אידיאולוגית תימשך כל עוד הוא מציע רק מסגרת ללא תוכן. התשובה אינה מילוי המסגרת באידיאולוגיה נגדית, אלא הכרה ש<strong>מסורת אורגנית, קהילה, משפחה וחיים רוחניים</strong> מספקים את המשמעות שהמסגרת הליברלית משאירה בכוונה פתוחה — ושהגנה על מקורות משמעות אורגניים אלה חיונית להגנת הליברליזם עצמו.</p>
+      <p><strong>כוח ניתן לריכוז, אבל חמלה לא.</strong> לכן משפחה וקהילה חייבות להתקיים גם אם הן מערערות שוויון הזדמנויות — ולכן הפרויקט המרקסיסטי לבטלן הוא לא רק טעות פוליטית אלא אסון קיומי.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ Diagnostic Tools ═══════════ -->
+  <section id="diagnostics">
+    <h2>כלי אבחון</h2>
+    <p>כלים מעשיים שנגזרים מהעדשה — שימושיים לכל מי שקורא מסמכים מוסדיים:</p>
+
+    <div class="diagnostic">
+      <h4>אבחנת "ללא אג'נדה"</h4>
+      <p>כשגוף מקצועי כותב "ללא אג'נדה" במה שאמורות להיות הנחיות קליניות שגרתיות — המילים עצמן הן הראיה.</p>
+      <div class="mechanism">
+        <strong>המנגנון:</strong> אנשי מקצוע לא מסייגים אג'נדות בפרקטיקה רגילה. ההסתייגות עצמה מעידה שאג'נדה קיימת — ושהכותבים יודעים שהיא קיימת.
+      </div>
+      <blockquote class="critical">
+        "חקרנית וללא אג'נדה"
+        <span class="source">האיגוד לפסיכיאטריה של הילד, הר"י — תגובה למשרד הבריאות, 2023</span>
+      </blockquote>
+      <p><strong>דפוס כללי:</strong> חפשו שפה מגוננת במסמכים מקצועיים שחושפת מה שהכותבים עדים לו אך אינם יכולים לומר ישירות.</p>
+      <a class="source-link" href="https://aosshalem-dev.github.io/ima-medical-ethics/" target="_blank">הר"י — אתיקה רפואית &#8592;</a>
+    </div>
+
+    <div class="diagnostic">
+      <h4>מודל שלוש שכבות הראיות</h4>
+      <p>תקן הניתוח של כל פרויקטי המחקר:</p>
+      <ol style="margin: 10px 20px; line-height: 2.2;">
+        <li><strong>עובדתי/שטחי</strong> (Gemini research) — מבנה ארגוני, פיננסים, כוח אדם</li>
+        <li><strong>ראיה ישירה</strong> (מקורות ראשוניים) — תוכן בפועל, חומר מאחורי חומת תשלום, ציטוטים</li>
+        <li><strong>עומק אידיאולוגי</strong> (אלכסון/תיאוריה) — שורשים אקדמיים, מטרות מוצהרות, מתודולוגיה</li>
+      </ol>
+      <div class="mechanism">
+        <strong>שלוש השכבות יחד = בלתי-ניתן לדחייה.</strong> שכבה אחת בודדת ניתנת לפירוש חלופי. שלוש שכבות שמצביעות לאותו כיוון — לא.
+      </div>
+    </div>
+
+    <div class="diagnostic">
+      <h4>מודל הווירוס</h4>
+      <p>אנלוגיה מבנית (לא מטאפורה) לאופן שבו אידיאולוגיה חודרת למוסדות:</p>
+      <div class="pipeline">
+        <span class="pipeline-node">חדירה</span>
+        <span class="pipeline-arrow">&#8594;</span>
+        <span class="pipeline-node">חטיפה</span>
+        <span class="pipeline-arrow">&#8594;</span>
+        <span class="pipeline-node">שכפול</span>
+        <span class="pipeline-arrow">&#8594;</span>
+        <span class="pipeline-node">דיכוי מערכת חיסון</span>
+      </div>
+      <blockquote class="english critical">
+        "Women's Studies as Virus" — the authors themselves compare their strategy to Ebola and HIV.
+        <span class="source">Fahs &amp; Karger, 2016</span>
+      </blockquote>
+      <p>כשהפרקטיקנים עצמם משתמשים באנלוגיה הווירלית — זה לא אנחנו שמכתירים. הם מתארים את האסטרטגיה שלהם.</p>
+    </div>
+
+    <div class="diagnostic">
+      <h4>כלל ה-3%</h4>
+      <p>מיעוט מונע מעצב מחדש רוב שאנן. לא נדרשת תנועה המונית — נדרשת <strong>יזמות מוסדית מרוכזת</strong>.</p>
+      <div class="mechanism">
+        ב-20 ערים נבדקו 2,859 תוכניות חינוכיות. 1.1% קיבלו ציון 4-5 (חשש גבוה). 6 תוכניות קיבלו ציון 5 (קריטי). מפעילים עיקריים: דרור ישראל, ARCCI, מצמיחים. <strong>תוכן מגדר+מיניות = מכפיל סיכון 19x</strong>.
+      </div>
+      <a class="source-link" href="https://aosshalem-dev.github.io/educational-programs/" target="_blank">דירוג ערים — תוכניות חינוכיות &#8592;</a>
+    </div>
+
+    <div class="diagnostic">
+      <h4>דיקטטורת האותיות הקטנות</h4>
+      <p>מטרות מעורפלות &#8594; יישום ספציפי &#8594; כוח שרירותי.</p>
+      <div class="mechanism">
+        <strong>הדפוס:</strong> החקיקה או ההנחיה מנוסחת ברמה מופשטת ("קידום שוויון"), היישום נקבע על ידי ועדות שלא נבחרו, וכוח האכיפה הופך לשרירותי כי ההגדרות גמישות. מי ששולט בהגדרות שולט בפועל — גם ללא מנדט דמוקרטי.
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Source Concepts ═══════════ -->
+  <section id="sources">
+    <h2>מושגי מקור</h2>
+    <p>המושגים הממוספרים המקוריים שהזינו את המסגרת. טקסט אנושי — מובא כלשונו.</p>
+
+    <div class="raw-concept">
+      <div class="concept-num">#22</div>
+      <div class="concept-title">נאמנות שבטית למושגים נזילים</div>
+      <div class="human-text">
+        זו כניעות תודעה. נאמנות למושג כמו "התנגדות לדיכוי" שגוף אחד ובסופו של דבר אדם אחד יכול להגדיר כרצונו. לדוגמא: "חמאס מדוכאים." או "גבר שלא מורשה להיכנס לשירותי נשים הוא מדוכא."
+      </div>
+      <div class="human-notice">מקור: מושגים ממוספרים — ובחרת בחיים. טקסט מקורי, לא נערך.</div>
+    </div>
+
+    <div class="raw-concept">
+      <div class="concept-num">#23</div>
+      <div class="concept-title">איחוד סמכויות</div>
+      <div class="human-text">
+        סימפטום מובהק של התפוררות מרחב השיח המשותף. ביטול ביקורת רציונלית בשם עמדה מוסרית וביטול ביקורת ערכית של אדם אחר בשם סמכות אקדמית. איחוד הסמכויות מסיר את ההגבלות הפנימיות של כל תחום.
+      </div>
+      <div class="human-notice">מקור: מושגים ממוספרים — ובחרת בחיים. טקסט מקורי, לא נערך.</div>
+    </div>
+
+    <div class="meaning">
+      <div class="meaning-label">הרצף</div>
+      המושגים הממוספרים (22, 23 ואחרים) הם החומר הגולמי. עדשת הליבה מארגנת אותם למסגרת מבנית — מאקסיומה, דרך סולם אונטולוגי וארכיטקטורה חברתית, עד שבעת דפוסי הפתולוגיה. מושג 22 הופך לדפוס 6, מושג 23 הופך לדפוס 7, ותיאור מפל הכניעה (זהות/מיליה/אינטרס) הופך לדפוס 5.
+    </div>
+  </section>
+
+  <!-- ═══════════ Applied ═══════════ -->
   <section id="applied">
     <h2>יישום: איפה העדשה פועלת</h2>
     <p>עדשת הליבה היא השכבה האנליטית הבסיסית — כל פרויקטי המחקר מיישמים אותה:</p>
@@ -878,7 +1722,7 @@ footer a {
 
 <!-- Footer -->
 <footer>
-  צבי שלם · עדשת הליבה — ובחרת בחיים
+  צבי שלם &middot; עדשת הליבה — ובחרת בחיים
   <br>
   <a href="https://aosshalem-dev.github.io/rosetta-stone/hub.html">חזרה למרכז המחקר</a>
 </footer>
@@ -886,20 +1730,20 @@ footer a {
 <!-- Active nav highlighting -->
 <script>
 (function() {
-  const links = document.querySelectorAll('.nav-links a');
-  const sections = [];
-  links.forEach(link => {
-    const id = link.getAttribute('href').replace('#', '');
-    const el = document.getElementById(id);
-    if (el) sections.push({ id, el, link });
+  var links = document.querySelectorAll('.nav-links a');
+  var sections = [];
+  links.forEach(function(link) {
+    var id = link.getAttribute('href').replace('#', '');
+    var el = document.getElementById(id);
+    if (el) sections.push({ id: id, el: el, link: link });
   });
 
   function update() {
-    let current = sections[0];
-    for (const s of sections) {
-      if (s.el.getBoundingClientRect().top <= 80) current = s;
+    var current = sections[0];
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].el.getBoundingClientRect().top <= 80) current = sections[i];
     }
-    links.forEach(l => l.classList.remove('active'));
+    links.forEach(function(l) { l.classList.remove('active'); });
     if (current) current.link.classList.add('active');
   }
 
