@@ -1,5 +1,9 @@
 # Core Lens: ובחרת בחיים
 
+## Terminology: Chron
+
+When Zvi says `Chron`, he means the one-minute Python scheduler/checker process for reminders and scheduled deliveries: the loop that checks due `pending_actions`, daily digests, and reminder jobs, then fires Telegram/email actions. Treat `Chron` as the agreed name for that per-minute reminders scheduler; do not confuse it with general chronology or calendar events.
+
 ## Content Abstract
 **Thesis:** There exists a minimum shared structural infrastructure — not a worldview, not a culture — on which any culture that chooses life and human spirit can build. This infrastructure provides detection patterns for pathologies that attack it.
 **Key outputs:**
